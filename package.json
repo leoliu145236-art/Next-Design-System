@@ -1,0 +1,21 @@
+{
+  "name": "next-design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "workspace:list": "pnpm list --recursive --depth -1",
+    "typecheck": "tsc -p apps/docs && tsc -p packages/tokens && tsc -p packages/ui && tsc -p packages/antd-adapter",
+    "lint": "oxlint apps packages",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "oxlint": "^1.90.0",
+    "prettier": "^3.0.0",
+    "typescript": "~7.0.2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "plugins": ["react", "typescript", "jsx-a11y", "import"],
+  "ignorePatterns": ["**/node_modules/**", "**/dist/**", "**/coverage/**"]
+}
