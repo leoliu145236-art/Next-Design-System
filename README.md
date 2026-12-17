@@ -2,6 +2,24 @@
 
 Next Design System 是一个基于 pnpm workspace 的设计系统 Monorepo。
 
+## 项目预览
+
+**文档站**：集中展示设计规范、设计基础和组件用法。
+
+![设计系统文档站](./docs/images/docs-overview.png)
+
+**设计系统结构**：设计基础、组件实现和文档示例之间的关系。
+
+![设计系统结构图](./docs/images/architecture.png)
+
+**园区工作台**：在业务页面中展示数据概览与图表。
+
+![园区工作台](./docs/images/workbench.png)
+
+**告警处置**：展示告警统计、状态和列表操作。
+
+![告警处置页面](./docs/images/alert-workbench.png)
+
 ## 工作区结构
 
 - `apps/docs`：设计系统文档与组件预览应用
