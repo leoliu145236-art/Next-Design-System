@@ -1,0 +1,86 @@
+.examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 288px), 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+}
+
+.example {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+
+.example figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-height: var(--control-height-lg);
+  padding: var(--space-xxs) var(--space-sm);
+  font-weight: var(--font-weight-secondary);
+}
+
+.example .motionToggle {
+  color: var(--color-text-secondary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-xxs);
+}
+
+.swatch {
+  inline-size: 100%;
+  min-block-size: 128px;
+  aspect-ratio: 2.7;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.fullscreenDialog {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.fullscreenBackground {
+  width: 100%;
+  height: 100%;
+}
+
+.fullscreenControls {
+  position: absolute;
+  inset: var(--space-lg) var(--space-lg) auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  color: var(--color-text);
+  font-weight: var(--font-weight-secondary);
+}
+
+.fullscreenDialog:has([data-background='spotlight']) .fullscreenControls {
+  color: var(--color-icon-inverse);
+}
+
+@media (max-width: 540px) {
+  .fullscreenControls {
+    inset: var(--space-sm) var(--space-sm) auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .example .motionToggle {
+    display: none;
+  }
+}

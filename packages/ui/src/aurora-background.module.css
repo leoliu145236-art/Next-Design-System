@@ -1,0 +1,30 @@
+.root {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--color-bg-container, #fff);
+}
+
+.root::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 8% 8%,
+      color-mix(in srgb, var(--aurora-cyan, var(--cyan-100, #b5f5ec)) 48%, white),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse at 88% 12%,
+      color-mix(in srgb, var(--aurora-purple, var(--purple-100, #efdbff)) 48%, white),
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse at 48% 90%,
+      color-mix(in srgb, var(--aurora-warm, var(--gold-50, #fefbe6)) 55%, white),
+      transparent 76%
+    );
+}

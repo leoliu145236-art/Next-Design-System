@@ -1,0 +1,184 @@
+.main {
+  display: grid;
+  align-content: start;
+  gap: var(--space);
+  min-width: 0;
+  padding: var(--space-lg);
+}
+
+.header,
+.result {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.titleRow,
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.titleRow h1 {
+  margin: 0;
+  font-size: var(--font-size-heading-4);
+  line-height: var(--line-height-heading-4);
+}
+
+.main .backLink {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-link);
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space);
+}
+
+.metric[aria-pressed='true'] {
+  border-color: var(--color-primary-border);
+  background: var(--color-primary-bg);
+}
+
+.tableCard {
+  min-width: 0;
+  padding: var(--space) var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+  box-shadow: var(--shadow);
+}
+
+.toolbar {
+  margin-bottom: var(--space);
+}
+
+.listName,
+.query,
+.eventTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.listName h2,
+.drawerHeader h2,
+.eventTitle h3,
+.history h3 {
+  margin: 0;
+  font-size: var(--font-size-heading-5);
+  line-height: var(--line-height-heading-5);
+}
+
+.listName span,
+.history p {
+  color: var(--color-text-secondary);
+}
+
+.query :global(.ant-select) {
+  min-width: 108px;
+}
+
+.tableCard :global(.ant-btn-link) {
+  padding-inline: 0;
+  color: var(--color-link);
+}
+
+.drawer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.drawerHeader {
+  display: flex;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  padding-inline: var(--space-lg);
+  border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.drawerHeader > div {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.drawerBody {
+  display: grid;
+  align-content: start;
+  gap: var(--space-lg);
+  min-height: 0;
+  overflow: auto;
+  padding: var(--space-lg);
+}
+
+.result textarea {
+  resize: none;
+}
+
+.workOrderDescription {
+  resize: none;
+}
+
+.workOrderFeedback {
+  margin-top: var(--space-sm);
+}
+
+.workOrder h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  line-height: var(--line-height-heading-5);
+}
+
+.workOrderActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.workOrderActions :global(.ant-btn-link) {
+  padding-inline: 0;
+}
+
+.workOrderNote {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.history h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.history p {
+  margin: var(--space-xxs) 0 0;
+}
+
+@media (max-width: 760px) {
+  .main,
+  .tableCard {
+    padding: var(--space);
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric {
+    min-height: 0;
+  }
+
+  .query {
+    width: 100%;
+  }
+}

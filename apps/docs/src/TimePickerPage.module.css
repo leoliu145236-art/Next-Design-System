@@ -1,0 +1,36 @@
+.preview, .variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.field { display: block; margin-bottom: var(--space-xs); color: var(--color-text); }
+.picker, .range { width: 328px; max-width: 100%; }
+.feedback { display: block; margin-top: var(--space); color: var(--color-text-secondary); }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
+.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
+.stack { display: grid; gap: var(--space); }
+.errorText { display: block; margin-top: var(--space-xs); color: var(--color-error); }
+.preview :global(.ant-picker), .variants :global(.ant-picker:not(.ant-picker-status-error)) { border-color: var(--input-border); }
+.preview :global(.ant-picker:not(.ant-picker-disabled):hover), .variants :global(.ant-picker:not(.ant-picker-disabled):not(.ant-picker-status-error):hover) { border-color: var(--input-border-hover); }
+.preview :global(.ant-picker-focused), .variants :global(.ant-picker-focused:not(.ant-picker-status-error)) { border-color: var(--input-border-focus); box-shadow: var(--input-shadow-focus); }
+.variants :global(.ant-picker-status-error), .variants :global(.ant-picker-status-error:hover), .variants :global(.ant-picker-status-error.ant-picker-focused) { border-color: var(--color-error) !important; }
+.timePopup { min-width: 168px !important; width: 168px; }
+.timePopup :global(.ant-picker-panel-container) { width: 168px; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-bg-elevated); box-shadow: var(--shadow-hover); }
+.timePopup :global(.ant-picker-time-panel), .timePopup :global(.ant-picker-content) { width: 168px; }
+.timePopup:has(:global(.ant-picker-time-panel-column:nth-child(2):last-child)) { min-width: 112px !important; width: 112px; }
+.timePopup:has(:global(.ant-picker-time-panel-column:nth-child(2):last-child)) :global(.ant-picker-panel-container),
+.timePopup:has(:global(.ant-picker-time-panel-column:nth-child(2):last-child)) :global(.ant-picker-time-panel),
+.timePopup:has(:global(.ant-picker-time-panel-column:nth-child(2):last-child)) :global(.ant-picker-content) { width: 112px; }
+.timePopup:global(.ant-picker-dropdown-range) :global(.ant-picker-panel-container) { flex: 0 0 168px; margin-left: 0 !important; margin-right: 0 !important; }
+.timePopup:global(.ant-picker-dropdown-range) { min-width: 328px !important; width: 328px; }
+.timePopup:global(.ant-picker-dropdown-range) :global(.ant-picker-range-wrapper) { width: 328px; }
+.timePopup:global(.ant-picker-dropdown-range) :global(.ant-picker-panel-container:not([style*="margin-left: 0px"])) { transform: translateX(160px); }
+.timePopup :global(.ant-picker-time-panel-column) { width: 56px; flex: 0 0 56px; }
+.timePopup :global(.ant-picker-time-panel-cell-inner) { margin: 0 4px; border-radius: var(--radius-sm); }
+.timePopup :global(.ant-picker-time-panel-cell-selected .ant-picker-time-panel-cell-inner) { background: var(--color-primary-bg) !important; color: var(--color-text); }
+.timePopup :global(.ant-picker-footer) { border-top: 1px solid var(--color-border-secondary); }
+.timePopup :global(.ant-picker-ranges) { display: flex; align-items: center; justify-content: space-between; height: 40px; min-height: 40px; padding: 4px 8px; }
+.timePopup :global(.ant-picker-now) { color: var(--color-primary); }
+.timePopup :global(.ant-picker-ok) { border: 0; }
+.timePopup :global(.ant-picker-ok:not(:disabled)) { background: var(--color-primary) !important; color: #fff !important; box-shadow: none; }
+.timePopup :global(.ant-picker-ok:not(:disabled):hover),
+.timePopup :global(.ant-picker-ok:not(:disabled):focus-visible) { background: var(--color-primary-hover) !important; color: #fff !important; }
+.variants :global(.ant-picker-range .ant-picker-active-bar) { background: var(--color-primary) !important; }
+@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } }

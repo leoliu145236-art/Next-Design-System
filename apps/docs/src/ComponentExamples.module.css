@@ -1,0 +1,163 @@
+.demoButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--button-icon-gap);
+  height: var(--button-height);
+  padding: 0 var(--button-padding-inline);
+  border-radius: var(--button-radius);
+  font-size: var(--button-font-size);
+  line-height: var(--button-line-height);
+  font-weight: var(--button-font-weight);
+  white-space: nowrap;
+  border: 0;
+}
+.primaryButton {
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+.primaryButton:hover:not(:disabled),
+.hoverPrimary {
+  background: var(--button-primary-bg-hover);
+}
+.primaryButton:active:not(:disabled) {
+  background: var(--button-primary-bg-active);
+}
+.secondaryButton {
+  background: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+  border: var(--control-border-width) solid var(--button-secondary-border);
+}
+.secondaryButton:hover:not(:disabled),
+.hoverSecondary {
+  background: var(--button-secondary-bg-hover);
+  border-color: var(--color-primary-hover);
+}
+.secondaryButton:active:not(:disabled) {
+  background: var(--button-secondary-bg-active);
+}
+.demoButton:disabled {
+  background: var(--control-bg-disabled);
+  color: var(--control-text-disabled);
+  cursor: not-allowed;
+}
+.secondaryButton:disabled {
+  border-color: var(--control-border-disabled);
+}
+.demoButton:focus-visible,
+.demoNav:focus-visible {
+  outline: var(--control-focus-width) solid var(--control-focus-color);
+  outline-offset: var(--control-focus-offset);
+}
+.demoInput {
+  height: var(--input-height);
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  border: var(--control-border-width) solid var(--input-border);
+  border-radius: var(--input-radius);
+  background: var(--input-bg);
+  color: var(--input-text);
+  padding: 0 var(--input-padding-inline);
+  font-size: var(--input-font-size);
+  line-height: var(--input-line-height);
+  font-weight: var(--font-weight);
+  outline: none;
+}
+.demoInput::placeholder {
+  color: var(--input-placeholder);
+}
+.demoInput:hover:not(:disabled),
+.hoverInput {
+  border-color: var(--input-border-hover);
+}
+.demoInput:focus-visible {
+  border-color: var(--input-border-focus);
+  outline: var(--control-focus-width) solid var(--control-focus-color);
+  outline-offset: var(--control-focus-offset);
+}
+.demoInput:disabled {
+  background: var(--control-bg-disabled);
+  color: var(--control-text-disabled);
+  border-color: var(--control-border-disabled);
+  cursor: not-allowed;
+}
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--badge-icon-gap);
+  padding: 0 var(--badge-padding-inline);
+  border-radius: var(--badge-radius);
+  font-size: var(--badge-font-size);
+  line-height: var(--badge-line-height);
+  font-weight: var(--font-weight);
+  white-space: nowrap;
+}
+.statusBadge i {
+  width: var(--badge-dot-size);
+  height: var(--badge-dot-size);
+  flex: 0 0 var(--badge-dot-size);
+  border-radius: var(--radius-full);
+  background: currentColor;
+}
+.badgeblue {
+  color: var(--badge-info-text);
+  background: var(--badge-info-bg);
+}
+.badgegreen {
+  color: var(--badge-success-text);
+  background: var(--badge-success-bg);
+}
+.badgeamber {
+  color: var(--badge-warning-text);
+  background: var(--badge-warning-bg);
+}
+.badgered {
+  color: var(--badge-error-text);
+  background: var(--badge-error-bg);
+}
+.disabledPreview .statusBadge {
+  color: var(--control-text-disabled);
+  background: var(--control-bg-disabled);
+}
+.demoNav {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--nav-item-icon-gap);
+  height: var(--nav-item-height);
+  padding: 0 var(--nav-item-padding-inline);
+  color: var(--nav-item-text);
+  font-weight: var(--font-weight);
+  font-size: var(--nav-item-font-size);
+  line-height: var(--nav-item-line-height);
+  border-radius: var(--nav-item-radius);
+  border: 0;
+  background: transparent;
+}
+.demoNav:hover:not(:disabled),
+.hoverNav {
+  color: var(--nav-item-text-hover);
+  background: var(--nav-item-bg-hover);
+}
+.demoNav:active:not(:disabled) {
+  color: var(--color-primary-active);
+  background: var(--nav-item-bg-selected);
+}
+.demoNav:disabled {
+  color: var(--control-text-disabled);
+  cursor: not-allowed;
+  background: transparent;
+}
+.navGlyph {
+  width: var(--nav-item-icon-size);
+  height: var(--nav-item-icon-size);
+  flex: 0 0 var(--nav-item-icon-size);
+  color: var(--color-icon-default);
+}
+.demoNav:hover:not(:disabled) .navGlyph,
+.hoverNav .navGlyph {
+  color: var(--color-icon-primary);
+}
+.demoNav:disabled .navGlyph {
+  color: var(--color-icon-disabled);
+}

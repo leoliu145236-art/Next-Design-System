@@ -1,0 +1,68 @@
+.description {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  color: var(--color-text-tertiary);
+  margin: 0 0 20px;
+}
+.families {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+.family {
+  min-width: 0;
+}
+.family h4 {
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-sm);
+  font-weight: var(--font-weight-secondary);
+  margin: 0 0 10px;
+}
+.family h4 span {
+  color: var(--color-text-tertiary);
+  margin-left: 8px;
+  font-weight: var(--font-weight);
+}
+.colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.chip {
+  flex: 0 0 144px;
+  max-width: 100%;
+  min-width: 0;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  display: grid;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  font-weight: var(--font-weight);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+.fill {
+  display: block;
+  height: 44px;
+  border: 1px solid var(--color-border-secondary);
+  border-radius: 4px;
+}
+.chip:hover .fill {
+  box-shadow: 0 0 0 2px #b8d4ff;
+}
+.chip code {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  font-family: var(--font-code);
+}
+.message {
+  display: block;
+  min-height: 20px;
+  margin-top: 12px;
+  color: var(--color-primary);
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+}

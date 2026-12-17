@@ -1,0 +1,65 @@
+.spec {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-sm);
+}
+.spec strong { font-weight: var(--font-weight-secondary); }
+.spec p { margin: var(--space-xxs) 0 0; color: var(--color-text-secondary); }
+.icon {
+  width: var(--icon-size-lg);
+  height: var(--icon-size-lg);
+  flex: 0 0 var(--icon-size-lg);
+  color: var(--color-icon-default);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 144px), 1fr));
+  gap: var(--space-sm);
+}
+.card {
+  cursor: pointer;
+  text-align: center;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-width: 0;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-sm);
+}
+.card code { color: var(--color-text-secondary); overflow-wrap: anywhere; text-align: center; }
+.card:hover { border-color: var(--color-primary-border); background: var(--color-primary-bg); }
+.card:active { background: var(--color-primary-bg-hover); }
+.card:focus-visible { outline: var(--control-focus-width) solid var(--control-focus-color); outline-offset: var(--control-focus-offset); }
+.copyToolbar { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-xs); margin-top: var(--space-sm); font-size: var(--font-size-sm); line-height: var(--line-height-sm); }
+.copyToolbar select { min-height: var(--control-height); padding: 0 var(--space-xs); border: var(--control-border-width) solid var(--input-border); border-radius: var(--input-radius); background: var(--input-bg); color: var(--color-text); font: inherit; }
+.copyFeedback { color: var(--color-text-secondary); overflow-wrap: anywhere; }
+
+.count { margin-left: var(--space-xs); font-size: var(--font-size-sm); line-height: var(--line-height-sm); font-weight: var(--font-weight); color: var(--color-text-secondary); }
+.searchArea { margin-top: var(--space-lg); }
+.searchLabel { display: block; margin-bottom: var(--space-xs); font-size: var(--font-size-sm); line-height: var(--line-height-sm); font-weight: var(--font-weight-secondary); }
+.searchField { display: flex; align-items: center; gap: var(--space-xs); width: 100%; min-width: 0; height: var(--input-height); padding: 0 var(--input-padding-inline); background: var(--input-bg); border: var(--control-border-width) solid var(--input-border); border-radius: var(--input-radius); color: var(--color-icon-secondary); }
+.searchField:hover { border-color: var(--input-border-hover); }
+.searchField:focus-within { border-color: var(--input-border-focus); outline: none; box-shadow: var(--input-shadow-focus); }
+.searchField > svg { flex-shrink: 0; }
+.searchField svg { width: var(--icon-size-sm); height: var(--icon-size-sm); }
+.searchField input { flex: 1; width: 100%; min-width: 0; height: 100%; padding: 0; border: 0; outline: none; background: transparent; color: var(--input-text); font-size: var(--input-font-size); line-height: var(--input-line-height); }
+.searchField input:focus-visible { outline: none; }
+.searchField input::placeholder { color: var(--input-placeholder); }
+.searchField input::-webkit-search-cancel-button { display: none; }
+.searchField button { display: grid; place-items: center; flex-shrink: 0; padding: var(--space-xxs); border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--color-icon-secondary); }
+.searchField button:hover { background: var(--color-fill-tertiary); color: var(--color-icon-hover); }
+.searchStatus, .empty { margin: var(--space-xs) 0 0; font-size: var(--font-size-sm); line-height: var(--line-height-sm); color: var(--color-text-secondary); }
+.empty { grid-column: 1 / -1; padding: var(--space-lg); background: var(--color-bg-container); border-radius: var(--radius-lg); }

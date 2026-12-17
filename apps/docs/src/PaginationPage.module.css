@@ -1,0 +1,19 @@
+.controls { display: flex; flex-wrap: wrap; gap: var(--space); margin: var(--space-md) 0; }
+.controls label { display: grid; gap: var(--space-xs); color: var(--color-text-secondary); font-size: var(--font-size-sm); }
+.preview { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.listHeading { display: flex; justify-content: space-between; gap: var(--space); color: var(--color-text); }
+.listHeading span { color: var(--color-text-secondary); }
+.sampleRows { margin-top: var(--space); border-top: 1px solid var(--color-border-secondary); }
+.sampleRows > div { display: flex; justify-content: space-between; gap: var(--space); padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-border-secondary); }
+.sampleRows small { color: var(--color-text-tertiary); }
+.paginationRow { display: flex; justify-content: flex-end; margin-top: var(--space); overflow-x: auto; padding-bottom: var(--space-xxs); }
+.paginationRow :global(.ant-pagination) { flex: 0 0 auto; }
+.feedback { display: block; margin-top: var(--space-xs); color: var(--color-text-secondary); font-size: var(--font-size-sm); }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: var(--space); margin-top: var(--space); }
+.variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
+.variants :global(.ant-pagination) { overflow-x: auto; padding-bottom: var(--space-xxs); }
+.preview :global(.ant-pagination-item-active), .variants :global(.ant-pagination-item-active) { border-color: var(--color-primary); }
+.preview :global(.ant-pagination-item-active a), .variants :global(.ant-pagination-item-active a) { color: var(--color-primary); }
+@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } .paginationRow { justify-content: flex-start; } }

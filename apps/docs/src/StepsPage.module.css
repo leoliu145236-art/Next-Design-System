@@ -1,0 +1,44 @@
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-lg); margin: var(--space-md) 0; }
+.controls label { display: inline-flex; align-items: center; gap: var(--space-xs); color: var(--color-text-secondary); font-size: var(--font-size-sm); }
+.preview { display: grid; gap: var(--space-lg); min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.stepsWrap { min-width: 0; overflow-x: auto; padding-bottom: var(--space-xs); }
+.stepsWrap :global(.ant-steps) { min-width: 420px; }
+.stage { padding: var(--space-lg); border-radius: var(--radius-md); background: var(--color-bg-container); }
+.stage h3 { margin: var(--space-xs) 0; font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.stage p { margin: 0; color: var(--color-text-secondary); }
+.eyebrow { color: var(--color-text-tertiary); font-size: var(--font-size-sm); }
+.actions { display: flex; gap: var(--space-xs); margin-top: var(--space); }
+.actions .primaryAction:global(.ant-btn) { border: 0 !important; box-shadow: none; }
+.actions .primaryAction:global(.ant-btn:not(:disabled)) { background: var(--button-primary-bg) !important; color: var(--button-primary-text) !important; }
+.actions .primaryAction:global(.ant-btn:not(:disabled):hover) { background: var(--button-primary-bg-hover) !important; }
+.actions .primaryAction:global(.ant-btn:not(:disabled):active) { background: var(--button-primary-bg-active) !important; }
+.verticalPreview { grid-template-columns: minmax(180px, 1fr) minmax(0, 1.3fr); }
+.verticalPreview .stepsWrap :global(.ant-steps) { min-width: 0; }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
+.variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
+.variants :global(.ant-steps) { overflow-x: auto; padding-bottom: var(--space-xs); }
+.preview :global(.ant-steps-item-process .ant-steps-item-icon),
+.variants :global(.ant-steps-item-process .ant-steps-item-icon) { background: var(--color-primary) !important; border-color: var(--color-primary) !important; }
+.preview :global(.ant-steps-item-process .ant-steps-item-title),
+.variants :global(.ant-steps-item-process .ant-steps-item-title) { color: var(--color-primary); }
+.preview :global(.ant-steps-item-finish .ant-steps-item-icon),
+.variants :global(.ant-steps-item-finish .ant-steps-item-icon) { background: var(--color-primary-bg) !important; border-color: transparent !important; }
+.preview :global(.ant-steps-item-finish .ant-steps-item-icon .ant-steps-item-icon-finish),
+.variants :global(.ant-steps-item-finish .ant-steps-item-icon .ant-steps-item-icon-finish) { color: var(--color-primary) !important; }
+.preview :global(.ant-steps-item-rail-process),
+.preview :global(.ant-steps-item-rail-finish),
+.variants :global(.ant-steps-item-rail-process),
+.variants :global(.ant-steps-item-rail-finish) { border-color: var(--color-primary) !important; }
+.preview :global(.ant-steps-item-rail-error),
+.variants :global(.ant-steps-item-rail-error) { border-color: var(--color-error) !important; }
+.preview :global(.ant-steps-item-error .ant-steps-item-icon),
+.variants :global(.ant-steps-item-error .ant-steps-item-icon) { background: var(--color-error) !important; border-color: var(--color-error) !important; }
+.preview :global(.ant-steps-item-error .ant-steps-item-icon .ant-steps-item-icon-error),
+.variants :global(.ant-steps-item-error .ant-steps-item-icon .ant-steps-item-icon-error) { color: var(--color-bg-container) !important; }
+.preview :global(.ant-steps-item-error .ant-steps-item-title),
+.variants :global(.ant-steps-item-error .ant-steps-item-title),
+.preview :global(.ant-steps-item-error .ant-steps-item-content),
+.variants :global(.ant-steps-item-error .ant-steps-item-content) { color: var(--color-error-text) !important; }
+@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } .verticalPreview { grid-template-columns: 1fr; } }

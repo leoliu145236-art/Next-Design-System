@@ -1,0 +1,927 @@
+{
+  "fileKey": "IusmbOPhqul2JZbKeeKIc8",
+  "nodeId": "59:615",
+  "notes": [
+    "Gold group layer names incorrectly say volcano; bound variables confirm Gold.",
+    "Black swatch label duplicates neutral-10; bound variable Base Palette/Gray/11 confirms step 11."
+  ],
+  "swatches": [
+    {
+      "id": "59:627",
+      "name": "Swatch / red / 1",
+      "label": "red-1",
+      "hex": "#FFF1F0",
+      "variableId": "VariableID:10:1637"
+    },
+    {
+      "id": "59:630",
+      "name": "Swatch / red / 2",
+      "label": "red-2",
+      "hex": "#FFCCC7",
+      "variableId": "VariableID:10:1638"
+    },
+    {
+      "id": "59:633",
+      "name": "Swatch / red / 3",
+      "label": "red-3",
+      "hex": "#FFA39E",
+      "variableId": "VariableID:10:1639"
+    },
+    {
+      "id": "59:636",
+      "name": "Swatch / red / 4",
+      "label": "red-4",
+      "hex": "#FF7875",
+      "variableId": "VariableID:10:1640"
+    },
+    {
+      "id": "59:639",
+      "name": "Swatch / red / 5",
+      "label": "red-5",
+      "hex": "#FF4D4F",
+      "variableId": "VariableID:10:1641"
+    },
+    {
+      "id": "59:642",
+      "name": "Swatch / red / 6",
+      "label": "red-6",
+      "hex": "#F5222D",
+      "variableId": "VariableID:10:1642"
+    },
+    {
+      "id": "59:645",
+      "name": "Swatch / red / 7",
+      "label": "red-7",
+      "hex": "#CF1322",
+      "variableId": "VariableID:10:1643"
+    },
+    {
+      "id": "59:648",
+      "name": "Swatch / red / 8",
+      "label": "red-8",
+      "hex": "#A8071A",
+      "variableId": "VariableID:10:1644"
+    },
+    {
+      "id": "59:651",
+      "name": "Swatch / red / 9",
+      "label": "red-9",
+      "hex": "#820014",
+      "variableId": "VariableID:10:1645"
+    },
+    {
+      "id": "59:654",
+      "name": "Swatch / red / 10",
+      "label": "red-10",
+      "hex": "#5C0011",
+      "variableId": "VariableID:10:1646"
+    },
+    {
+      "id": "74:51",
+      "name": "Swatch / volcano / 1",
+      "label": "volcano-1",
+      "hex": "#FFF2E8",
+      "variableId": "VariableID:10:1647"
+    },
+    {
+      "id": "74:54",
+      "name": "Swatch / volcano / 2",
+      "label": "volcano-2",
+      "hex": "#FFD8BF",
+      "variableId": "VariableID:10:1648"
+    },
+    {
+      "id": "74:57",
+      "name": "Swatch / volcano / 3",
+      "label": "volcano-3",
+      "hex": "#FFBB96",
+      "variableId": "VariableID:10:1649"
+    },
+    {
+      "id": "74:60",
+      "name": "Swatch / volcano / 4",
+      "label": "volcano-4",
+      "hex": "#FF9C6E",
+      "variableId": "VariableID:10:1650"
+    },
+    {
+      "id": "74:63",
+      "name": "Swatch / volcano / 5",
+      "label": "volcano-5",
+      "hex": "#FF7A45",
+      "variableId": "VariableID:10:1651"
+    },
+    {
+      "id": "74:66",
+      "name": "Swatch / volcano / 6",
+      "label": "volcano-6",
+      "hex": "#FA541C",
+      "variableId": "VariableID:10:1652"
+    },
+    {
+      "id": "74:69",
+      "name": "Swatch / volcano / 7",
+      "label": "volcano-7",
+      "hex": "#D4380D",
+      "variableId": "VariableID:10:1653"
+    },
+    {
+      "id": "74:72",
+      "name": "Swatch / volcano / 8",
+      "label": "volcano-8",
+      "hex": "#AD2102",
+      "variableId": "VariableID:10:1654"
+    },
+    {
+      "id": "74:75",
+      "name": "Swatch / volcano / 9",
+      "label": "volcano-9",
+      "hex": "#871400",
+      "variableId": "VariableID:10:1655"
+    },
+    {
+      "id": "74:78",
+      "name": "Swatch / volcano / 10",
+      "label": "volcano-10",
+      "hex": "#610B00",
+      "variableId": "VariableID:10:1656"
+    },
+    {
+      "id": "74:449",
+      "name": "Swatch / orange / 1",
+      "label": "orange-1",
+      "hex": "#FFF7E6",
+      "variableId": "VariableID:10:1657"
+    },
+    {
+      "id": "74:452",
+      "name": "Swatch / orange / 2",
+      "label": "orange-2",
+      "hex": "#FFE7BA",
+      "variableId": "VariableID:10:1658"
+    },
+    {
+      "id": "74:455",
+      "name": "Swatch / orange / 3",
+      "label": "orange-3",
+      "hex": "#FFD591",
+      "variableId": "VariableID:10:1659"
+    },
+    {
+      "id": "74:458",
+      "name": "Swatch / orange / 4",
+      "label": "orange-4",
+      "hex": "#FFC069",
+      "variableId": "VariableID:10:1660"
+    },
+    {
+      "id": "74:461",
+      "name": "Swatch / orange / 5",
+      "label": "orange-5",
+      "hex": "#FFA940",
+      "variableId": "VariableID:10:1661"
+    },
+    {
+      "id": "74:464",
+      "name": "Swatch / orange / 6",
+      "label": "orange-6",
+      "hex": "#FA8C16",
+      "variableId": "VariableID:10:1662"
+    },
+    {
+      "id": "74:467",
+      "name": "Swatch / orange / 7",
+      "label": "orange-7",
+      "hex": "#D46B08",
+      "variableId": "VariableID:10:1663"
+    },
+    {
+      "id": "74:470",
+      "name": "Swatch / orange / 8",
+      "label": "orange-8",
+      "hex": "#AD4E00",
+      "variableId": "VariableID:10:1664"
+    },
+    {
+      "id": "74:473",
+      "name": "Swatch / orange / 9",
+      "label": "orange-9",
+      "hex": "#873800",
+      "variableId": "VariableID:10:1665"
+    },
+    {
+      "id": "74:476",
+      "name": "Swatch / orange / 10",
+      "label": "orange-10",
+      "hex": "#612500",
+      "variableId": "VariableID:10:1666"
+    },
+    {
+      "id": "74:482",
+      "name": "Swatch / volcano / 1",
+      "label": "gold-1",
+      "hex": "#FEFBE6",
+      "variableId": "VariableID:10:1667"
+    },
+    {
+      "id": "74:485",
+      "name": "Swatch / volcano / 2",
+      "label": "gold-2",
+      "hex": "#FFF1B8",
+      "variableId": "VariableID:10:1668"
+    },
+    {
+      "id": "74:488",
+      "name": "Swatch / volcano / 3",
+      "label": "gold-3",
+      "hex": "#FFE58F",
+      "variableId": "VariableID:10:1669"
+    },
+    {
+      "id": "74:491",
+      "name": "Swatch / volcano / 4",
+      "label": "gold-4",
+      "hex": "#FFD666",
+      "variableId": "VariableID:10:1670"
+    },
+    {
+      "id": "74:494",
+      "name": "Swatch / volcano / 5",
+      "label": "gold-5",
+      "hex": "#FFC53D",
+      "variableId": "VariableID:10:1671"
+    },
+    {
+      "id": "74:497",
+      "name": "Swatch / volcano / 6",
+      "label": "gold-6",
+      "hex": "#FAAD14",
+      "variableId": "VariableID:10:1672"
+    },
+    {
+      "id": "74:500",
+      "name": "Swatch / volcano / 7",
+      "label": "gold-7",
+      "hex": "#D48806",
+      "variableId": "VariableID:10:1673"
+    },
+    {
+      "id": "74:503",
+      "name": "Swatch / volcano / 8",
+      "label": "gold-8",
+      "hex": "#AD6800",
+      "variableId": "VariableID:10:1674"
+    },
+    {
+      "id": "74:506",
+      "name": "Swatch / volcano / 9",
+      "label": "gold-9",
+      "hex": "#874D00",
+      "variableId": "VariableID:10:1675"
+    },
+    {
+      "id": "74:509",
+      "name": "Swatch / volcano / 10",
+      "label": "gold-10",
+      "hex": "#613400",
+      "variableId": "VariableID:10:1676"
+    },
+    {
+      "id": "74:549",
+      "name": "Swatch / yellow / 1",
+      "label": "yellow-1",
+      "hex": "#FEFFE6",
+      "variableId": "VariableID:10:1677"
+    },
+    {
+      "id": "74:552",
+      "name": "Swatch / yellow / 2",
+      "label": "yellow-2",
+      "hex": "#FFFFB8",
+      "variableId": "VariableID:10:1678"
+    },
+    {
+      "id": "74:555",
+      "name": "Swatch / yellow / 3",
+      "label": "yellow-3",
+      "hex": "#FFFB8F",
+      "variableId": "VariableID:10:1679"
+    },
+    {
+      "id": "74:558",
+      "name": "Swatch / yellow / 4",
+      "label": "yellow-4",
+      "hex": "#FFF566",
+      "variableId": "VariableID:10:1680"
+    },
+    {
+      "id": "74:561",
+      "name": "Swatch / yellow / 5",
+      "label": "yellow-5",
+      "hex": "#FFEC3D",
+      "variableId": "VariableID:10:1681"
+    },
+    {
+      "id": "74:564",
+      "name": "Swatch / yellow / 6",
+      "label": "yellow-6",
+      "hex": "#FADB14",
+      "variableId": "VariableID:10:1682"
+    },
+    {
+      "id": "74:567",
+      "name": "Swatch / yellow / 7",
+      "label": "yellow-7",
+      "hex": "#D4B106",
+      "variableId": "VariableID:10:1683"
+    },
+    {
+      "id": "74:570",
+      "name": "Swatch / yellow / 8",
+      "label": "yellow-8",
+      "hex": "#AD8B00",
+      "variableId": "VariableID:10:1684"
+    },
+    {
+      "id": "74:573",
+      "name": "Swatch / yellow / 9",
+      "label": "yellow-9",
+      "hex": "#876800",
+      "variableId": "VariableID:10:1685"
+    },
+    {
+      "id": "74:576",
+      "name": "Swatch / yellow / 10",
+      "label": "yellow-10",
+      "hex": "#614700",
+      "variableId": "VariableID:10:1686"
+    },
+    {
+      "id": "74:582",
+      "name": "Swatch / lime / 1",
+      "label": "lime-1",
+      "hex": "#FCFFE6",
+      "variableId": "VariableID:10:1687"
+    },
+    {
+      "id": "74:585",
+      "name": "Swatch / lime / 2",
+      "label": "lime-2",
+      "hex": "#F4FFB8",
+      "variableId": "VariableID:10:1688"
+    },
+    {
+      "id": "74:588",
+      "name": "Swatch / lime / 3",
+      "label": "lime-3",
+      "hex": "#EAFF8F",
+      "variableId": "VariableID:10:1689"
+    },
+    {
+      "id": "74:591",
+      "name": "Swatch / lime / 4",
+      "label": "lime-4",
+      "hex": "#D3F261",
+      "variableId": "VariableID:10:1690"
+    },
+    {
+      "id": "74:594",
+      "name": "Swatch / lime / 5",
+      "label": "lime-5",
+      "hex": "#BAE637",
+      "variableId": "VariableID:10:1691"
+    },
+    {
+      "id": "74:597",
+      "name": "Swatch / lime / 6",
+      "label": "lime-6",
+      "hex": "#A0D911",
+      "variableId": "VariableID:10:1692"
+    },
+    {
+      "id": "74:600",
+      "name": "Swatch / lime / 7",
+      "label": "lime-7",
+      "hex": "#7CB305",
+      "variableId": "VariableID:10:1693"
+    },
+    {
+      "id": "74:603",
+      "name": "Swatch / lime / 8",
+      "label": "lime-8",
+      "hex": "#5B8C00",
+      "variableId": "VariableID:10:1694"
+    },
+    {
+      "id": "74:606",
+      "name": "Swatch / lime / 9",
+      "label": "lime-9",
+      "hex": "#3F6600",
+      "variableId": "VariableID:10:1695"
+    },
+    {
+      "id": "74:609",
+      "name": "Swatch / lime / 10",
+      "label": "lime-10",
+      "hex": "#254000",
+      "variableId": "VariableID:10:1696"
+    },
+    {
+      "id": "74:615",
+      "name": "Swatch / green / 1",
+      "label": "green-1",
+      "hex": "#F6FFED",
+      "variableId": "VariableID:10:1697"
+    },
+    {
+      "id": "74:618",
+      "name": "Swatch / green / 2",
+      "label": "green-2",
+      "hex": "#D9F7BE",
+      "variableId": "VariableID:10:1698"
+    },
+    {
+      "id": "74:621",
+      "name": "Swatch / green / 3",
+      "label": "green-3",
+      "hex": "#B7EB8F",
+      "variableId": "VariableID:10:1699"
+    },
+    {
+      "id": "74:624",
+      "name": "Swatch / green / 4",
+      "label": "green-4",
+      "hex": "#95DE64",
+      "variableId": "VariableID:10:1700"
+    },
+    {
+      "id": "74:627",
+      "name": "Swatch / green / 5",
+      "label": "green-5",
+      "hex": "#73D13D",
+      "variableId": "VariableID:10:1701"
+    },
+    {
+      "id": "74:630",
+      "name": "Swatch / green / 6",
+      "label": "green-6",
+      "hex": "#52C41A",
+      "variableId": "VariableID:10:1702"
+    },
+    {
+      "id": "74:633",
+      "name": "Swatch / green / 7",
+      "label": "green-7",
+      "hex": "#389E0D",
+      "variableId": "VariableID:10:1703"
+    },
+    {
+      "id": "74:636",
+      "name": "Swatch / green / 8",
+      "label": "green-8",
+      "hex": "#237804",
+      "variableId": "VariableID:10:1704"
+    },
+    {
+      "id": "74:639",
+      "name": "Swatch / green / 9",
+      "label": "green-9",
+      "hex": "#135200",
+      "variableId": "VariableID:10:1705"
+    },
+    {
+      "id": "74:642",
+      "name": "Swatch / green / 10",
+      "label": "green-10",
+      "hex": "#092B00",
+      "variableId": "VariableID:10:1706"
+    },
+    {
+      "id": "74:648",
+      "name": "Swatch / cyan / 1",
+      "label": "cyan-1",
+      "hex": "#E6FFFB",
+      "variableId": "VariableID:10:1707"
+    },
+    {
+      "id": "74:651",
+      "name": "Swatch / cyan / 2",
+      "label": "cyan-2",
+      "hex": "#B5F5EC",
+      "variableId": "VariableID:10:1708"
+    },
+    {
+      "id": "74:654",
+      "name": "Swatch / cyan / 3",
+      "label": "cyan-3",
+      "hex": "#87E8DE",
+      "variableId": "VariableID:10:1709"
+    },
+    {
+      "id": "74:657",
+      "name": "Swatch / cyan / 4",
+      "label": "cyan-4",
+      "hex": "#5CDBD3",
+      "variableId": "VariableID:10:1710"
+    },
+    {
+      "id": "74:660",
+      "name": "Swatch / cyan / 5",
+      "label": "cyan-5",
+      "hex": "#36CFC9",
+      "variableId": "VariableID:10:1711"
+    },
+    {
+      "id": "74:663",
+      "name": "Swatch / cyan / 6",
+      "label": "cyan-6",
+      "hex": "#13C2C2",
+      "variableId": "VariableID:10:1712"
+    },
+    {
+      "id": "74:666",
+      "name": "Swatch / cyan / 7",
+      "label": "cyan-7",
+      "hex": "#08979C",
+      "variableId": "VariableID:10:1713"
+    },
+    {
+      "id": "74:669",
+      "name": "Swatch / cyan / 8",
+      "label": "cyan-8",
+      "hex": "#006D75",
+      "variableId": "VariableID:10:1714"
+    },
+    {
+      "id": "74:672",
+      "name": "Swatch / cyan / 9",
+      "label": "cyan-9",
+      "hex": "#00474F",
+      "variableId": "VariableID:10:1715"
+    },
+    {
+      "id": "74:675",
+      "name": "Swatch / cyan / 10",
+      "label": "cyan-10",
+      "hex": "#002329",
+      "variableId": "VariableID:10:1716"
+    },
+    {
+      "id": "74:682",
+      "name": "Swatch / blue / 1",
+      "label": "blue-1",
+      "hex": "#E6F4FF",
+      "variableId": "VariableID:10:1717"
+    },
+    {
+      "id": "74:685",
+      "name": "Swatch / blue / 2",
+      "label": "blue-2",
+      "hex": "#BAE0FF",
+      "variableId": "VariableID:10:1718"
+    },
+    {
+      "id": "74:688",
+      "name": "Swatch / blue / 3",
+      "label": "blue-3",
+      "hex": "#91CAFF",
+      "variableId": "VariableID:10:1719"
+    },
+    {
+      "id": "74:691",
+      "name": "Swatch / blue / 4",
+      "label": "blue-4",
+      "hex": "#69B1FF",
+      "variableId": "VariableID:10:1720"
+    },
+    {
+      "id": "74:694",
+      "name": "Swatch / blue / 5",
+      "label": "blue-5",
+      "hex": "#4096FF",
+      "variableId": "VariableID:10:1721"
+    },
+    {
+      "id": "74:697",
+      "name": "Swatch / blue / 6",
+      "label": "blue-6",
+      "hex": "#1677FF",
+      "variableId": "VariableID:10:1722"
+    },
+    {
+      "id": "74:700",
+      "name": "Swatch / blue / 7",
+      "label": "blue-7",
+      "hex": "#0958D9",
+      "variableId": "VariableID:10:1723"
+    },
+    {
+      "id": "74:703",
+      "name": "Swatch / blue / 8",
+      "label": "blue-8",
+      "hex": "#003EB3",
+      "variableId": "VariableID:10:1724"
+    },
+    {
+      "id": "74:706",
+      "name": "Swatch / blue / 9",
+      "label": "blue-9",
+      "hex": "#002C8C",
+      "variableId": "VariableID:10:1725"
+    },
+    {
+      "id": "74:709",
+      "name": "Swatch / blue / 10",
+      "label": "blue-10",
+      "hex": "#001D66",
+      "variableId": "VariableID:10:1726"
+    },
+    {
+      "id": "74:715",
+      "name": "Swatch / geekblue / 1",
+      "label": "geekblue-1",
+      "hex": "#F0F5FF",
+      "variableId": "VariableID:10:1727"
+    },
+    {
+      "id": "74:718",
+      "name": "Swatch / geekblue / 2",
+      "label": "geekblue-2",
+      "hex": "#D6E4FF",
+      "variableId": "VariableID:10:1728"
+    },
+    {
+      "id": "74:721",
+      "name": "Swatch / geekblue / 3",
+      "label": "geekblue-3",
+      "hex": "#ADC6FF",
+      "variableId": "VariableID:10:1729"
+    },
+    {
+      "id": "74:724",
+      "name": "Swatch / geekblue / 4",
+      "label": "geekblue-4",
+      "hex": "#85A5FF",
+      "variableId": "VariableID:10:1730"
+    },
+    {
+      "id": "74:727",
+      "name": "Swatch / geekblue / 5",
+      "label": "geekblue-5",
+      "hex": "#597EF7",
+      "variableId": "VariableID:10:1731"
+    },
+    {
+      "id": "74:730",
+      "name": "Swatch / geekblue / 6",
+      "label": "geekblue-6",
+      "hex": "#2F54EB",
+      "variableId": "VariableID:10:1732"
+    },
+    {
+      "id": "74:733",
+      "name": "Swatch / geekblue / 7",
+      "label": "geekblue-7",
+      "hex": "#1D39C4",
+      "variableId": "VariableID:10:1733"
+    },
+    {
+      "id": "74:736",
+      "name": "Swatch / geekblue / 8",
+      "label": "geekblue-8",
+      "hex": "#10239E",
+      "variableId": "VariableID:10:1734"
+    },
+    {
+      "id": "74:739",
+      "name": "Swatch / geekblue / 9",
+      "label": "geekblue-9",
+      "hex": "#061178",
+      "variableId": "VariableID:10:1735"
+    },
+    {
+      "id": "74:742",
+      "name": "Swatch / geekblue / 10",
+      "label": "geekblue-10",
+      "hex": "#030852",
+      "variableId": "VariableID:10:1736"
+    },
+    {
+      "id": "74:748",
+      "name": "Swatch / purple / 1",
+      "label": "purple-1",
+      "hex": "#F9F0FF",
+      "variableId": "VariableID:10:1737"
+    },
+    {
+      "id": "74:751",
+      "name": "Swatch / purple / 2",
+      "label": "purple-2",
+      "hex": "#EFDBFF",
+      "variableId": "VariableID:10:1738"
+    },
+    {
+      "id": "74:754",
+      "name": "Swatch / purple / 3",
+      "label": "purple-3",
+      "hex": "#D3ADF7",
+      "variableId": "VariableID:10:1739"
+    },
+    {
+      "id": "74:757",
+      "name": "Swatch / purple / 4",
+      "label": "purple-4",
+      "hex": "#B37FEB",
+      "variableId": "VariableID:10:1740"
+    },
+    {
+      "id": "74:760",
+      "name": "Swatch / purple / 5",
+      "label": "purple-5",
+      "hex": "#9254DE",
+      "variableId": "VariableID:10:1741"
+    },
+    {
+      "id": "74:763",
+      "name": "Swatch / purple / 6",
+      "label": "purple-6",
+      "hex": "#722ED1",
+      "variableId": "VariableID:10:1742"
+    },
+    {
+      "id": "74:766",
+      "name": "Swatch / purple / 7",
+      "label": "purple-7",
+      "hex": "#531DAB",
+      "variableId": "VariableID:10:1743"
+    },
+    {
+      "id": "74:769",
+      "name": "Swatch / purple / 8",
+      "label": "purple-8",
+      "hex": "#391085",
+      "variableId": "VariableID:10:1744"
+    },
+    {
+      "id": "74:772",
+      "name": "Swatch / purple / 9",
+      "label": "purple-9",
+      "hex": "#22075E",
+      "variableId": "VariableID:10:1745"
+    },
+    {
+      "id": "74:775",
+      "name": "Swatch / purple / 10",
+      "label": "purple-10",
+      "hex": "#120338",
+      "variableId": "VariableID:10:1746"
+    },
+    {
+      "id": "74:781",
+      "name": "Swatch / magenta / 1",
+      "label": "magenta-1",
+      "hex": "#FFF0F6",
+      "variableId": "VariableID:10:1747"
+    },
+    {
+      "id": "74:784",
+      "name": "Swatch / magenta / 2",
+      "label": "magenta-2",
+      "hex": "#FFD6E7",
+      "variableId": "VariableID:10:1748"
+    },
+    {
+      "id": "74:787",
+      "name": "Swatch / magenta / 3",
+      "label": "magenta-3",
+      "hex": "#FFADD2",
+      "variableId": "VariableID:10:1749"
+    },
+    {
+      "id": "74:790",
+      "name": "Swatch / magenta / 4",
+      "label": "magenta-4",
+      "hex": "#FF85C0",
+      "variableId": "VariableID:10:1750"
+    },
+    {
+      "id": "74:793",
+      "name": "Swatch / magenta / 5",
+      "label": "magenta-5",
+      "hex": "#F759AB",
+      "variableId": "VariableID:10:1751"
+    },
+    {
+      "id": "74:796",
+      "name": "Swatch / magenta / 6",
+      "label": "magenta-6",
+      "hex": "#EB2F96",
+      "variableId": "VariableID:10:1752"
+    },
+    {
+      "id": "74:799",
+      "name": "Swatch / magenta / 7",
+      "label": "magenta-7",
+      "hex": "#C41D7F",
+      "variableId": "VariableID:10:1753"
+    },
+    {
+      "id": "74:802",
+      "name": "Swatch / magenta / 8",
+      "label": "magenta-8",
+      "hex": "#9E1068",
+      "variableId": "VariableID:10:1754"
+    },
+    {
+      "id": "74:805",
+      "name": "Swatch / magenta / 9",
+      "label": "magenta-9",
+      "hex": "#780650",
+      "variableId": "VariableID:10:1755"
+    },
+    {
+      "id": "74:808",
+      "name": "Swatch / magenta / 10",
+      "label": "magenta-10",
+      "hex": "#520339",
+      "variableId": "VariableID:10:1756"
+    },
+    {
+      "id": "84:812",
+      "name": "Swatch / neutral / 1",
+      "label": "neutral-1",
+      "hex": "#FFFFFF",
+      "variableId": "VariableID:10:1757"
+    },
+    {
+      "id": "84:815",
+      "name": "Swatch / neutral / 2",
+      "label": "neutral-2",
+      "hex": "#FAFAFA",
+      "variableId": "VariableID:10:1758"
+    },
+    {
+      "id": "84:818",
+      "name": "Swatch / neutral / 3",
+      "label": "neutral-3",
+      "hex": "#F5F5F5",
+      "variableId": "VariableID:10:1759"
+    },
+    {
+      "id": "84:821",
+      "name": "Swatch / neutral / 4",
+      "label": "neutral-4",
+      "hex": "#F0F0F0",
+      "variableId": "VariableID:10:1760"
+    },
+    {
+      "id": "84:824",
+      "name": "Swatch / neutral / 5",
+      "label": "neutral-5",
+      "hex": "#D9D9D9",
+      "variableId": "VariableID:10:1761"
+    },
+    {
+      "id": "84:827",
+      "name": "Swatch / neutral / 6",
+      "label": "neutral-6",
+      "hex": "#BFBFBF",
+      "variableId": "VariableID:10:1762"
+    },
+    {
+      "id": "84:830",
+      "name": "Swatch / neutral / 7",
+      "label": "neutral-7",
+      "hex": "#8C8C8C",
+      "variableId": "VariableID:10:1763"
+    },
+    {
+      "id": "84:833",
+      "name": "Swatch / neutral  / 8",
+      "label": "neutral-8",
+      "hex": "#595959",
+      "variableId": "VariableID:10:1764"
+    },
+    {
+      "id": "84:836",
+      "name": "Swatch / neutral / 9",
+      "label": "neutral-9",
+      "hex": "#434343",
+      "variableId": "VariableID:10:1765"
+    },
+    {
+      "id": "84:839",
+      "name": "Swatch / neutral / 10",
+      "label": "neutral-10",
+      "hex": "#262626",
+      "variableId": "VariableID:10:1766"
+    },
+    {
+      "id": "84:843",
+      "name": "Swatch / neutral / 11",
+      "label": "neutral-10",
+      "hex": "#000000",
+      "variableId": "VariableID:14:4"
+    }
+  ]
+}

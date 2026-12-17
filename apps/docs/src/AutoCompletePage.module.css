@@ -1,0 +1,17 @@
+.preview, .variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.field { display: grid; gap: var(--space-xs); width: 328px; max-width: 100%; color: var(--color-text); }
+.autocomplete { width: 328px; max-width: 100%; }
+.feedback { display: block; margin-top: var(--space); color: var(--color-text-secondary); }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
+.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
+.option { display: flex; justify-content: space-between; gap: var(--space); }
+.option strong { font-weight: var(--font-weight-secondary); }
+.option small { color: var(--color-text-secondary); }
+.stack { display: grid; gap: var(--space); }
+.errorText { display: block; margin-top: var(--space-xs); color: var(--color-error); }
+.preview :global(.ant-select-selector), .variants :global(.ant-select-selector) { border-color: var(--input-border) !important; }
+.preview :global(.ant-select:not(.ant-select-disabled):hover .ant-select-selector), .variants :global(.ant-select:not(.ant-select-disabled):not(.ant-select-status-error):hover .ant-select-selector) { border-color: var(--input-border-hover) !important; }
+.preview :global(.ant-select-focused .ant-select-selector), .variants :global(.ant-select-focused:not(.ant-select-status-error) .ant-select-selector) { border-color: var(--input-border-focus) !important; box-shadow: var(--input-shadow-focus) !important; }
+.variants :global(.ant-select-status-error .ant-select-selector) { border-color: var(--color-error) !important; }
+@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } .option { display: grid; gap: var(--space-xxs); } }

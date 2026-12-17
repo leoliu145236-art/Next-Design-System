@@ -1,0 +1,26 @@
+.demo, .variants article { min-width: 0; padding: 24px; border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
+.variants article { overflow: hidden; }
+.page :global(.cards) > article { padding: 24px; }
+.dragger { width: 100%; }
+.dragger :global(.ant-upload-drag) { min-height: 220px; }
+.dragger :global(.ant-upload-drag .ant-upload.ant-upload-btn) { box-sizing: border-box; display: flex; min-height: 220px; align-items: center; justify-content: center; padding: 24px; }
+.dragger :global(.ant-upload-drag-container) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-xxs); }
+.dragIcon { margin: 0 0 var(--space); color: var(--color-primary); font-size: 38px; line-height: 1; }
+.dragTitle { margin: 0 0 var(--space-xxs); color: var(--color-text); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.dragHint, .muted { color: var(--color-text-secondary); font-size: var(--font-size-sm); }
+.dragHint { margin: 0; }
+.demoFooter { display: flex; align-items: center; justify-content: space-between; gap: var(--space); margin-top: var(--space); color: var(--color-text-secondary); }
+.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
+.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
+.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
+.variants article > :last-child { max-width: 100%; }
+.compactDragger, .compactDragger :global(.ant-upload), .compactDragger :global(.ant-upload-drag) { box-sizing: border-box; width: 100%; max-width: 100%; }
+.compactDragger :global(.ant-upload-drag) { height: auto !important; min-height: 136px; }
+.compactDragger :global(.ant-upload-drag .ant-upload.ant-upload-btn) { box-sizing: border-box; display: flex; min-height: 136px; align-items: center; justify-content: center; padding: 16px; }
+.compactDragger :global(.ant-upload-drag-container) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-xxs); }
+.compactIcon { margin: 0 0 var(--space-xs) !important; color: var(--color-primary) !important; font-size: 28px; }
+.compactDragger :global(.ant-upload-drag-container > p:not(.compactIcon)) { margin-bottom: var(--space-xxs); }
+.variants :global(.ant-progress), .variants :global(.ant-upload-wrapper) { width: 100%; }
+.variants :global(.ant-upload-list) { margin-top: 0; }
+.variants article .muted { display: block; margin-top: var(--space-xs); }
+@media (max-width: 720px) { .demo, .variants article { padding: 24px; } .demoFooter { align-items: flex-start; flex-direction: column; } }
