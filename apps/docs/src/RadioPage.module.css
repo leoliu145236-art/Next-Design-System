@@ -1,20 +1,94 @@
-.preview, .variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
-.preview h3, .variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.preview p, .variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
-.options { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space); }
-.options :global(.ant-radio-wrapper) { margin-inline-end: 0; }
-.feedback { display: block; margin-top: var(--space-lg); color: var(--color-text-secondary); }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
-.vertical { display: grid; gap: var(--space); }
-.vertical :global(.ant-radio-wrapper) { display: inline-flex; align-items: flex-start; }
-.vertical :global(.ant-radio) { margin-top: 4px; }
-.optionText { display: grid; gap: var(--space-xs); }
-.optionText strong { font-weight: var(--font-weight-secondary); }
-.optionText small { color: var(--color-text-secondary); }
-.preview :global(.ant-radio:not(.ant-radio-disabled)), .variants :global(.ant-radio:not(.ant-radio-disabled)) { background: var(--color-bg-container) !important; }
-.preview :global(.ant-radio-wrapper:not(.ant-radio-wrapper-disabled):hover .ant-radio:not(.ant-radio-checked):not(.ant-radio-disabled)),
-.variants :global(.ant-radio-wrapper:not(.ant-radio-wrapper-disabled):hover .ant-radio:not(.ant-radio-checked):not(.ant-radio-disabled)) { border-color: var(--color-primary-border-hover) !important; }
-.preview :global(.ant-radio-checked:not(.ant-radio-disabled)), .variants :global(.ant-radio-checked:not(.ant-radio-disabled)) { border-color: var(--color-primary) !important; }
-.preview :global(.ant-radio-checked:not(.ant-radio-disabled)::after), .variants :global(.ant-radio-checked:not(.ant-radio-disabled)::after) { background: var(--color-primary) !important; }
-.variants :global(.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)) { background: var(--color-primary) !important; border-color: var(--color-primary) !important; color: var(--color-bg-container) !important; }
-@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } }
+.preview,
+.variants article {
+  min-width: 0;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+.preview h3,
+.variants h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.preview p,
+.variants p {
+  margin: 0 0 var(--space);
+  color: var(--color-text-secondary);
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space);
+}
+.options :global(.ant-radio-wrapper) {
+  margin-inline-end: 0;
+}
+.feedback {
+  display: block;
+  margin-top: var(--space-lg);
+  color: var(--color-text-secondary);
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+}
+.vertical {
+  display: grid;
+  gap: var(--space);
+}
+.vertical :global(.ant-radio-wrapper) {
+  display: inline-flex;
+  align-items: flex-start;
+}
+.vertical :global(.ant-radio) {
+  margin-top: 4px;
+}
+.optionText {
+  display: grid;
+  gap: var(--space-xs);
+}
+.optionText strong {
+  font-weight: var(--font-weight-secondary);
+}
+.optionText small {
+  color: var(--color-text-secondary);
+}
+.preview :global(.ant-radio:not(.ant-radio-disabled)),
+.variants :global(.ant-radio:not(.ant-radio-disabled)) {
+  background: var(--color-bg-container) !important;
+}
+.preview
+  :global(
+    .ant-radio-wrapper:not(.ant-radio-wrapper-disabled):hover
+      .ant-radio:not(.ant-radio-checked):not(.ant-radio-disabled)
+  ),
+.variants
+  :global(
+    .ant-radio-wrapper:not(.ant-radio-wrapper-disabled):hover
+      .ant-radio:not(.ant-radio-checked):not(.ant-radio-disabled)
+  ) {
+  border-color: var(--color-primary-border-hover) !important;
+}
+.preview :global(.ant-radio-checked:not(.ant-radio-disabled)),
+.variants :global(.ant-radio-checked:not(.ant-radio-disabled)) {
+  border-color: var(--color-primary) !important;
+}
+.preview :global(.ant-radio-checked:not(.ant-radio-disabled)::after),
+.variants :global(.ant-radio-checked:not(.ant-radio-disabled)::after) {
+  background: var(--color-primary) !important;
+}
+.variants :global(.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)) {
+  background: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+  color: var(--color-bg-container) !important;
+}
+@media (max-width: 720px) {
+  .preview,
+  .variants article {
+    padding: var(--space-lg);
+  }
+}

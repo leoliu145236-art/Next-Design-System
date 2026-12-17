@@ -224,7 +224,8 @@ function PositionPage() {
         <div>
           <h2>使命</h2>
           <p>
-            Next Design System 是面向 AI 协作开发的设计系统与业务前端工作台。它为企业自动化产品提供统一的设计语言、可复用的组件和开发规范，帮助团队在同一工程中完成设计、开发与验收，提升交付效率与质量。
+            Next Design System 是面向 AI
+            协作开发的设计系统与业务前端工作台。它为企业自动化产品提供统一的设计语言、可复用的组件和开发规范，帮助团队在同一工程中完成设计、开发与验收，提升交付效率与质量。
           </p>
         </div>
       </section>
@@ -345,7 +346,10 @@ function FoundationPage({ id }: { id: string }) {
   return <GenericPage id={id} />;
 }
 
-const details: Record<string, { sections: { title: string; body: React.ReactNode; items: string[] }[] }> = {
+const details: Record<
+  string,
+  { sections: { title: string; body: React.ReactNode; items: string[] }[] }
+> = {
   'delivery-workflow': {
     sections: [
       {
@@ -579,9 +583,13 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
         title: '监控与告警处置 · 场景',
         body: (
           <>
-            值班人员在园区概览发现本周设备故障告警增加，需要定位异常设备、判断影响范围，并跟踪处置结果。
-            {' '}
-            <a className="docExampleLink" href="/?view=workbench&panel=alerts" target="_blank" rel="noreferrer">
+            值班人员在园区概览发现本周设备故障告警增加，需要定位异常设备、判断影响范围，并跟踪处置结果。{' '}
+            <a
+              className="docExampleLink"
+              href="/?view=workbench&panel=alerts"
+              target="_blank"
+              rel="noreferrer"
+            >
               打开告警处置示例 ↗
             </a>
           </>
@@ -636,9 +644,13 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
         title: '告警转工单',
         body: (
           <>
-            值班人员确认告警后，如果需要其他人员排查或维修，可从告警详情创建关联工单。
-            {' '}
-            <a className="docExampleLink" href="/?view=workbench&panel=alerts" target="_blank" rel="noreferrer">
+            值班人员确认告警后，如果需要其他人员排查或维修，可从告警详情创建关联工单。{' '}
+            <a
+              className="docExampleLink"
+              href="/?view=workbench&panel=alerts"
+              target="_blank"
+              rel="noreferrer"
+            >
               体验告警转工单 ↗
             </a>
           </>
@@ -684,9 +696,13 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
         title: '告警列表的筛选与返回',
         body: (
           <>
-            值班人员在告警列表中缩小查找范围，查看单条告警后继续浏览原列表。
-            {' '}
-            <a className="docExampleLink" href="/?view=workbench&panel=alerts" target="_blank" rel="noreferrer">
+            值班人员在告警列表中缩小查找范围，查看单条告警后继续浏览原列表。{' '}
+            <a
+              className="docExampleLink"
+              href="/?view=workbench&panel=alerts"
+              target="_blank"
+              rel="noreferrer"
+            >
               体验筛选与返回 ↗
             </a>
           </>
@@ -713,7 +729,32 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
     sections: [
       {
         title: '选用顺序',
-        body: (<>先查本系统的 <a className="docExampleLink" href="#color">语义色与 Token</a>、<a className="docExampleLink" href="#actions">组件示例</a>和<a className="docExampleLink" href="#page-patterns">页面模式</a>，再组合业务界面。Ant Design 的 <a className="docExampleLink" href="https://ant.design/docs/react/customize-theme/" target="_blank" rel="noreferrer">主题 Token 文档 ↗</a>可用于理解上游组件的定制能力；本项目的具体取值以本地规范为准。</>),
+        body: (
+          <>
+            先查本系统的{' '}
+            <a className="docExampleLink" href="#color">
+              语义色与 Token
+            </a>
+            、
+            <a className="docExampleLink" href="#actions">
+              组件示例
+            </a>
+            和
+            <a className="docExampleLink" href="#page-patterns">
+              页面模式
+            </a>
+            ，再组合业务界面。Ant Design 的{' '}
+            <a
+              className="docExampleLink"
+              href="https://ant.design/docs/react/customize-theme/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              主题 Token 文档 ↗
+            </a>
+            可用于理解上游组件的定制能力；本项目的具体取值以本地规范为准。
+          </>
+        ),
         items: [
           '先确定元素语义，再引用对应 CSS 变量；不要因数值相同而混用背景、文字或状态 Token。',
           '先核对 packages/ui/src/index.ts 的导出。已有封装组件直接复用；示例使用 Ant Design 的，沿用示例中的组件和变体。',
@@ -731,7 +772,24 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
       },
       {
         title: '验收示例',
-        body: (<>以<a className="docExampleLink" href="#page-patterns">页面模式</a>和<a className="docExampleLink" href="/?view=workbench&panel=alerts" target="_blank" rel="noreferrer">告警工作台 ↗</a>为例，从规范定位到页面核对。</>),
+        body: (
+          <>
+            以
+            <a className="docExampleLink" href="#page-patterns">
+              页面模式
+            </a>
+            和
+            <a
+              className="docExampleLink"
+              href="/?view=workbench&panel=alerts"
+              target="_blank"
+              rel="noreferrer"
+            >
+              告警工作台 ↗
+            </a>
+            为例，从规范定位到页面核对。
+          </>
+        ),
         items: [
           '核对列表的背景、文字、间距分别引用对应语义 Token。',
           '核对表格操作、筛选和分页沿用项目已有组件及页面规则。',
@@ -762,7 +820,24 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
       },
       {
         title: '视觉与动效',
-        body: (<>使用<a className="docExampleLink" href="#color">本地语义色</a>检查实际页面的文字、边界和焦点状态。可参考 Ant Design 的<a className="docExampleLink" href="https://ant.design/docs/spec/contrast/" target="_blank" rel="noreferrer">对比度规范 ↗</a>。</>),
+        body: (
+          <>
+            使用
+            <a className="docExampleLink" href="#color">
+              本地语义色
+            </a>
+            检查实际页面的文字、边界和焦点状态。可参考 Ant Design 的
+            <a
+              className="docExampleLink"
+              href="https://ant.design/docs/spec/contrast/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              对比度规范 ↗
+            </a>
+            。
+          </>
+        ),
         items: [
           '正文文字与背景的对比度至少 4.5:1；必要的图形和控件边界至少 3:1。',
           '放大文字或缩小视口后，仍可阅读内容和完成主要操作。',
@@ -771,7 +846,20 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
       },
       {
         title: '验收示例',
-        body: (<>打开<a className="docExampleLink" href="/?view=workbench&panel=alerts" target="_blank" rel="noreferrer">告警工作台 ↗</a>，依次完成筛选、查看详情和返回列表。</>),
+        body: (
+          <>
+            打开
+            <a
+              className="docExampleLink"
+              href="/?view=workbench&panel=alerts"
+              target="_blank"
+              rel="noreferrer"
+            >
+              告警工作台 ↗
+            </a>
+            ，依次完成筛选、查看详情和返回列表。
+          </>
+        ),
         items: [
           '只用键盘完成筛选、翻页、打开与关闭详情，确认焦点不丢失。',
           '用屏幕阅读器核对筛选字段、图标操作、结果条数及空结果提示。',
@@ -793,7 +881,24 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
       },
       {
         title: '页面与构建',
-        body: (<>以<a className="docExampleLink" href="#page-patterns">页面规则</a>为依据检查布局，并在真实页面中验证相关交互。Ant Design 的<a className="docExampleLink" href="https://ant.design/docs/react/migration-v6/" target="_blank" rel="noreferrer">迁移检查清单 ↗</a>提供依赖升级时的额外检查项。</>),
+        body: (
+          <>
+            以
+            <a className="docExampleLink" href="#page-patterns">
+              页面规则
+            </a>
+            为依据检查布局，并在真实页面中验证相关交互。Ant Design 的
+            <a
+              className="docExampleLink"
+              href="https://ant.design/docs/react/migration-v6/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              迁移检查清单 ↗
+            </a>
+            提供依赖升级时的额外检查项。
+          </>
+        ),
         items: [
           '检查目标视口中的布局、横向滚动、分页位置和空、加载、错误状态。',
           '运行项目构建；改动组件行为时，验证相关页面和交互路径。',
@@ -815,7 +920,20 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
     sections: [
       {
         title: '变更分类',
-        body: (<>按使用方是否需要改代码、设计稿或验收预期判断影响。Ant Design 的<a className="docExampleLink" href="https://ant.design/changelog/" target="_blank" rel="noreferrer">更新日志 ↗</a>按版本记录功能、修复与弃用，可作为记录格式参考。</>),
+        body: (
+          <>
+            按使用方是否需要改代码、设计稿或验收预期判断影响。Ant Design 的
+            <a
+              className="docExampleLink"
+              href="https://ant.design/changelog/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              更新日志 ↗
+            </a>
+            按版本记录功能、修复与弃用，可作为记录格式参考。
+          </>
+        ),
         items: [
           '修复：说明被修正的行为与受影响场景，并核对原有用法。',
           '新增：列出新增的 Token、组件属性或模式，以及默认行为。',
@@ -824,7 +942,20 @@ const details: Record<string, { sections: { title: string; body: React.ReactNode
       },
       {
         title: '弃用与迁移',
-        body: (<>上游升级可对照 Ant Design 的<a className="docExampleLink" href="https://ant.design/docs/react/migration-v6/" target="_blank" rel="noreferrer">v5 至 v6 迁移说明 ↗</a>；本系统的迁移说明仍需以本地实际 API 和页面为准。</>),
+        body: (
+          <>
+            上游升级可对照 Ant Design 的
+            <a
+              className="docExampleLink"
+              href="https://ant.design/docs/react/migration-v6/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              v5 至 v6 迁移说明 ↗
+            </a>
+            ；本系统的迁移说明仍需以本地实际 API 和页面为准。
+          </>
+        ),
         items: [
           '弃用项在文档中标明替代方案，并写明保留到哪个版本；移除前给使用方迁移时间。',
           '改变 Token 含义、组件默认值或页面共享行为时，逐一列出受影响的使用位置。',
@@ -921,7 +1052,42 @@ function getSections(id: string): Array<[string, string]> {
       ['pattern-workbench', '工作台示例'],
       ['pattern-workbench-checks', '工作台验收'],
     ];
-  if (id === 'divider' || id === 'flex' || id === 'grid' || id === 'layout' || id === 'masonry' || id === 'space' || id === 'splitter' || id === 'anchor' || id === 'breadcrumb' || id === 'dropdown' || id === 'menu' || id === 'pagination' || id === 'steps' || id === 'tabs' || id === 'checkbox' || id === 'radio' || id === 'switch' || id === 'input' || id === 'auto-complete' || id === 'cascader' || id === 'input-number' || id === 'color-picker' || id === 'select' || id === 'date-picker' || id === 'mentions' || id === 'rate' || id === 'slider' || id === 'time-picker' || id === 'form' || id === 'transfer' || id === 'tree-select' || id === 'upload' || dataDisplayPages.some((entry) => entry.id === id) || feedbackPages.some((entry) => entry.id === id))
+  if (
+    id === 'divider' ||
+    id === 'flex' ||
+    id === 'grid' ||
+    id === 'layout' ||
+    id === 'masonry' ||
+    id === 'space' ||
+    id === 'splitter' ||
+    id === 'anchor' ||
+    id === 'breadcrumb' ||
+    id === 'dropdown' ||
+    id === 'menu' ||
+    id === 'pagination' ||
+    id === 'steps' ||
+    id === 'tabs' ||
+    id === 'checkbox' ||
+    id === 'radio' ||
+    id === 'switch' ||
+    id === 'input' ||
+    id === 'auto-complete' ||
+    id === 'cascader' ||
+    id === 'input-number' ||
+    id === 'color-picker' ||
+    id === 'select' ||
+    id === 'date-picker' ||
+    id === 'mentions' ||
+    id === 'rate' ||
+    id === 'slider' ||
+    id === 'time-picker' ||
+    id === 'form' ||
+    id === 'transfer' ||
+    id === 'tree-select' ||
+    id === 'upload' ||
+    dataDisplayPages.some((entry) => entry.id === id) ||
+    feedbackPages.some((entry) => entry.id === id)
+  )
     return [
       ['use-cases', '使用场景'],
       ['interactive', '交互示例'],
@@ -1117,7 +1283,11 @@ export function App() {
               className={expandedGroups[subgroup.id] ? 'navChevron isExpanded' : 'navChevron'}
             />
           </button>
-          <div id={`nav-${subgroup.id}`} className="navChildren" hidden={!expandedGroups[subgroup.id]}>
+          <div
+            id={`nav-${subgroup.id}`}
+            className="navChildren"
+            hidden={!expandedGroups[subgroup.id]}
+          >
             {subgroup.pages.map((pageId) => renderNavEntry(pageId, depth + 1))}
           </div>
         </div>

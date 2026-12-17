@@ -1,13 +1,69 @@
-.page :global(.cards) > article { padding: 24px; }
-.demo, .variants article { min-width: 0; padding: 24px; border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
-.controls { display: flex; flex-wrap: wrap; gap: var(--space) var(--space-lg); margin-bottom: var(--space-lg); }
-.controls > label { display: grid; gap: var(--space-xs); color: var(--color-text-secondary); }
-.identity { display: flex; align-items: center; gap: var(--space); min-height: 72px; padding: var(--space); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); }
-.identity > div strong, .identity > div span { display: block; }
-.identity > div span { margin-top: var(--space-xxs); color: var(--color-text-secondary); }
-.row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space); }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
-.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
-.variants :global(.ant-avatar-group) { max-width: 100%; }
-@media (max-width: 720px) { .demo, .variants article { padding: 24px; } }
+.page :global(.cards) > article {
+  padding: 24px;
+}
+.demo,
+.variants article {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space) var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+.controls > div {
+  display: grid;
+  gap: var(--space-xs);
+  color: var(--color-text-secondary);
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+  min-height: 72px;
+  padding: var(--space);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+}
+.identity > div strong,
+.identity > div span {
+  display: block;
+}
+.identity > div span {
+  margin-top: var(--space-xxs);
+  color: var(--color-text-secondary);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space);
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+}
+.variants h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.variants p {
+  margin: 0 0 var(--space);
+  color: var(--color-text-secondary);
+}
+.variants :global(.ant-avatar-group) {
+  max-width: 100%;
+}
+@media (max-width: 720px) {
+  .demo,
+  .variants article {
+    padding: 24px;
+  }
+}

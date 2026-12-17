@@ -1,7 +1,15 @@
 import { useState } from 'react';
 import { ActionCard } from '@next-design-system/ui';
 import { Button, Tooltip, message } from 'antd';
-import { ArrowRight, Bell, CloudUpload, Download, ExternalLink, Info, Settings } from './vendor/lucide/index.mjs';
+import {
+  ArrowRight,
+  Bell,
+  CloudUpload,
+  Download,
+  ExternalLink,
+  Info,
+  Settings,
+} from './vendor/lucide/index.mjs';
 import shared from './DividerPage.module.css';
 import styles from './ActionCardPage.module.css';
 
@@ -34,7 +42,9 @@ export default function ActionCardPage() {
       {contextHolder}
       <section className="section" id="interactive">
         <h2>交互示例</h2>
-        <p className="sectionLead">动作卡片可以突出待办信息，也可以把相关任务和操作组合在同一容器中。</p>
+        <p className="sectionLead">
+          动作卡片可以突出待办信息，也可以把相关任务和操作组合在同一容器中。
+        </p>
         <div className={styles.examples}>
           <ActionCard
             layout="metric"
@@ -65,8 +75,16 @@ export default function ActionCardPage() {
               className={styles.row}
               title="导入项目数据"
               icon={<CloudUpload width={20} height={20} />}
-              description={<Tooltip title="使用模板整理项目数据后再导入"><Info width={14} height={14} /></Tooltip>}
-              secondaryAction={{ label: '下载模板', icon: <Download />, onClick: () => runAction('import', '模板下载') }}
+              description={
+                <Tooltip title="使用模板整理项目数据后再导入">
+                  <Info width={14} height={14} />
+                </Tooltip>
+              }
+              secondaryAction={{
+                label: '下载模板',
+                icon: <Download />,
+                onClick: () => runAction('import', '模板下载'),
+              }}
               action="开始导入"
               actionIcon={<ArrowRight />}
               onAction={() => runAction('import', '数据导入')}
@@ -78,7 +96,11 @@ export default function ActionCardPage() {
               layout="task"
               className={styles.row}
               title="配置通知规则"
-              description={<Tooltip title="管理项目通知的触发条件"><Info width={14} height={14} /></Tooltip>}
+              description={
+                <Tooltip title="管理项目通知的触发条件">
+                  <Info width={14} height={14} />
+                </Tooltip>
+              }
               action="去配置"
               actionIcon={<ExternalLink />}
               onAction={() => runAction('config', '通知规则配置')}
@@ -86,18 +108,31 @@ export default function ActionCardPage() {
             />
           </div>
         </div>
-        <Button size="middle" className={styles.replay ?? ''} onClick={() => setLoading({ alert: false, import: false, config: false })}>重置示例</Button>
+        <Button
+          size="middle"
+          className={styles.replay ?? ''}
+          onClick={() => setLoading({ alert: false, import: false, config: false })}
+        >
+          重置示例
+        </Button>
       </section>
 
       <section className="section" id="guidance">
         <h2>使用建议</h2>
-        <p className="sectionLead">动作卡片可组合图标、标题、帮助说明和一个或多个操作。主次操作都由按钮触发；同一容器中的卡片适合承载关联任务。</p>
+        <p className="sectionLead">
+          动作卡片可组合图标、标题、帮助说明和一个或多个操作。主次操作都由按钮触发；同一容器中的卡片适合承载关联任务。
+        </p>
       </section>
 
       <section className="section" id="development">
         <h2>开发用法</h2>
-        <p className="sectionLead">通过 <code>onAction</code> 处理主操作，使用 <code>secondaryAction</code> 提供次操作，并用 <code>loading</code> 和 <code>disabled</code> 表达当前状态。</p>
-        <pre className={shared.code}><code>{code}</code></pre>
+        <p className="sectionLead">
+          通过 <code>onAction</code> 处理主操作，使用 <code>secondaryAction</code> 提供次操作，并用{' '}
+          <code>loading</code> 和 <code>disabled</code> 表达当前状态。
+        </p>
+        <pre className={shared.code}>
+          <code>{code}</code>
+        </pre>
       </section>
     </>
   );

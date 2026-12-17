@@ -287,7 +287,11 @@ function ButtonVariants() {
         </article>
         <article className={styles.card}>
           <h3>危险主按钮</h3>
-          <Button type="primary" danger onClick={() => setFeedback('危险主按钮样式示例。真实删除请使用上方确认示例。')}>
+          <Button
+            type="primary"
+            danger
+            onClick={() => setFeedback('危险主按钮样式示例。真实删除请使用上方确认示例。')}
+          >
             删除任务
           </Button>
           <code>type="primary" danger</code>
@@ -311,7 +315,9 @@ function ButtonVariants() {
           <Button type="primary" size="small" onClick={() => setFeedback('小尺寸按钮：24px。')}>
             小按钮
           </Button>
-          <Button type="primary" onClick={() => setFeedback('默认按钮：32px。')}>默认按钮</Button>
+          <Button type="primary" onClick={() => setFeedback('默认按钮：32px。')}>
+            默认按钮
+          </Button>
           <Button type="primary" size="large" onClick={() => setFeedback('大尺寸按钮：40px。')}>
             大按钮
           </Button>
@@ -435,7 +441,10 @@ export default function GeneralComponentPage({ kind }: { kind: Kind }) {
                   ],
                 ]
               : [
-                  ['全局辅助入口', '帮助、客服、返回顶部等跨页面辅助功能，固定于页面边缘。浅色背景下使用品牌色主按钮突出入口，展开后的辅助操作使用白底黑色图标。'],
+                  [
+                    '全局辅助入口',
+                    '帮助、客服、返回顶部等跨页面辅助功能，固定于页面边缘。浅色背景下使用品牌色主按钮突出入口，展开后的辅助操作使用白底黑色图标。',
+                  ],
                   [
                     '位置与避让',
                     '默认距右侧与底部 24px，按钮组间距 12px；避让固定底栏、弹窗和移动端安全区。',

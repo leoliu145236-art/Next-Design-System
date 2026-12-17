@@ -155,7 +155,7 @@
 }
 .token {
   display: grid;
-  grid-template-columns: minmax(190px, 1fr) minmax(180px, 1.3fr) minmax(120px, .8fr);
+  grid-template-columns: minmax(190px, 1fr) minmax(180px, 1.3fr) minmax(120px, 0.8fr);
   gap: var(--space);
   padding: 14px 18px;
   align-items: center;
@@ -169,8 +169,15 @@
   color: var(--color-text-secondary);
   overflow-wrap: anywhere;
 }
-.tokenValue { display: grid; gap: 4px; min-width: 0; }
-.tokenValue small { color: var(--color-text-tertiary); overflow-wrap: anywhere; }
+.tokenValue {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.tokenValue small {
+  color: var(--color-text-tertiary);
+  overflow-wrap: anywhere;
+}
 .prop {
   min-width: 0;
   padding: var(--space-lg);

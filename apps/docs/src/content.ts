@@ -209,8 +209,16 @@ export const decorationPages = [
     label: '网页背景',
     summary: '适用于页面、横幅和空状态的六种背景效果。',
   },
-  { id: 'composite-shimmering-text', label: '闪光文字', summary: '带渐变高光的文字（ShimmeringText）。' },
-  { id: 'composite-text-reveal', label: '文字显现', summary: '展示文字出现时的动画效果（TextReveal）。' },
+  {
+    id: 'composite-shimmering-text',
+    label: '闪光文字',
+    summary: '带渐变高光的文字（ShimmeringText）。',
+  },
+  {
+    id: 'composite-text-reveal',
+    label: '文字显现',
+    summary: '展示文字出现时的动画效果（TextReveal）。',
+  },
 ].map((page) => ({ ...page, group: compositeComponentsPage.group }));
 
 export const groups = [
@@ -279,7 +287,8 @@ export const pages: Page[] = [
     id: 'delivery-workflow',
     label: '前端交付工作流',
     group: '概览',
-    summary: '从需求讨论到前端验收，在同一个 React 工程中复用设计规范、生成页面、预览调整和交付源码。',
+    summary:
+      '从需求讨论到前端验收，在同一个 React 工程中复用设计规范、生成页面、预览调整和交付源码。',
   },
   {
     id: 'roadmap',

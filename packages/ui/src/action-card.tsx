@@ -40,10 +40,16 @@ export function ActionCard({
   const unavailable = disabled || loading;
 
   return (
-    <article className={`${styles.root} ${layout === 'metric' ? styles.metric : ''} ${layout === 'task' ? styles.task : ''} ${className ?? ''}`}>
+    <article
+      className={`${styles.root} ${layout === 'metric' ? styles.metric : ''} ${layout === 'task' ? styles.task : ''} ${className ?? ''}`}
+    >
       <div className={styles.content}>
         <div className={styles.heading}>
-          {icon && <span className={styles.icon} aria-hidden="true">{icon}</span>}
+          {icon && (
+            <span className={styles.icon} aria-hidden="true">
+              {icon}
+            </span>
+          )}
           <h3 className={styles.title}>{title}</h3>
           {layout !== 'metric' && description && <span className={styles.help}>{description}</span>}
         </div>

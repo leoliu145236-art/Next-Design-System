@@ -1,19 +1,86 @@
-.page :global(.cards) > article, .demo, .variants article { min-width: 0; padding: 24px; border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
-.demo, .example { overflow: auto; }
-.badgeExample { padding: 12px 12px 0 0; overflow: visible; }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--space); }
-.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
-.row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space); }
-.stack { display: grid; gap: var(--space-xs); justify-items: start; }
-.calendar { max-width: 400px; }
-.input { width: min(320px, 100%); }
-.carousel { max-width: 600px; }
-.slide { display: grid; place-items: center; height: 170px; background: var(--color-primary-bg); color: var(--color-primary); font-size: var(--font-size-heading-4); }
-.metric { min-width: 210px; }
-.statistic :global(.ant-statistic-content-value) { font-weight: var(--font-weight-bold); }
-.chart { max-width: 520px; }
-.chart svg { display: block; width: 100%; }
-.chart span { color: var(--color-text-secondary); }
-.demo :global(.ant-table-wrapper), .example :global(.ant-table-wrapper) { min-width: 360px; }
-@media (max-width: 720px) { .page :global(.cards) > article, .demo, .variants article { padding: 24px; } }
+.page :global(.cards) > article,
+.demo,
+.variants article {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+.demo,
+.example {
+  overflow: auto;
+}
+.badgeExample {
+  padding: 12px 12px 0 0;
+  overflow: visible;
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: var(--space);
+}
+.variants h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.variants p {
+  margin: 0 0 var(--space);
+  color: var(--color-text-secondary);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space);
+}
+.stack {
+  display: grid;
+  gap: var(--space-xs);
+  justify-items: start;
+}
+.calendar {
+  max-width: 400px;
+}
+.input {
+  width: min(320px, 100%);
+}
+.carousel {
+  max-width: 600px;
+}
+.slide {
+  display: grid;
+  place-items: center;
+  height: 170px;
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+  font-size: var(--font-size-heading-4);
+}
+.metric {
+  min-width: 210px;
+}
+.statistic :global(.ant-statistic-content-value) {
+  font-weight: var(--font-weight-bold);
+}
+.chart {
+  max-width: 520px;
+}
+.chart svg {
+  display: block;
+  width: 100%;
+}
+.chart span {
+  color: var(--color-text-secondary);
+}
+.demo :global(.ant-table-wrapper),
+.example :global(.ant-table-wrapper) {
+  min-width: 360px;
+}
+@media (max-width: 720px) {
+  .page :global(.cards) > article,
+  .demo,
+  .variants article {
+    padding: 24px;
+  }
+}

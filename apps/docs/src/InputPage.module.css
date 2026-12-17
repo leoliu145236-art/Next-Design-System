@@ -1,26 +1,131 @@
-.preview, .variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
-.field { display: grid; gap: var(--space-xs); width: 328px; max-width: 100%; color: var(--color-text); }
-.feedback { display: block; margin-top: var(--space); color: var(--color-text-secondary); }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
-.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
-.variants :global(.ant-input), .variants :global(.ant-input-affix-wrapper), .variants :global(.ant-input-group-wrapper), .variants :global(.ant-input-textarea) { max-width: 100%; }
-.variants :global(.ant-input:not(textarea)), .variants :global(.ant-input-affix-wrapper), .variants :global(.ant-input-group-wrapper) { width: 328px; }
-.variants :global(.ant-input-search) { width: 328px; max-width: 100%; }
-.variants :global(.ant-input-search .ant-input) { width: auto; min-width: 0; flex: 1; }
-.variants :global(.ant-input-textarea-affix-wrapper) { width: 552px; max-width: 100%; }
-.stack { display: grid; justify-items: start; gap: var(--space); }
-.otpGroup { display: grid; gap: var(--space-sm); }
-.otpGroup :global(.ant-otp) { max-width: 100%; }
-.variants .otpGroup :global(.ant-otp .ant-input) { box-sizing: border-box; width: 32px; height: 32px; max-width: 100%; padding: 0; text-align: center; }
-.otpLabel { color: var(--color-text-secondary); }
-.otpGroup output { color: var(--color-text-secondary); }
-.result { display: block; margin-top: var(--space-sm); color: var(--color-text-tertiary); }
-.errorText { display: block; margin-top: var(--space-xs); color: var(--color-error); }
-.preview :global(.ant-input:hover:not(:disabled)), .preview :global(.ant-input-affix-wrapper:hover:not(.ant-input-affix-wrapper-disabled)), .variants :global(.ant-input:hover:not(:disabled)), .variants :global(.ant-input-affix-wrapper:hover:not(.ant-input-affix-wrapper-disabled)) { border-color: var(--input-border-hover) !important; }
-.preview :global(.ant-input:focus), .preview :global(.ant-input-affix-wrapper-focused), .variants :global(.ant-input:focus), .variants :global(.ant-input-affix-wrapper-focused) { border-color: var(--input-border-focus) !important; box-shadow: var(--input-shadow-focus) !important; }
-.variants :global(.ant-input-status-error) { border-color: var(--color-error) !important; }
-.variants :global(.ant-input-textarea-show-count) { position: relative; }
-.variants :global(.ant-input-textarea-show-count > textarea.ant-input) { min-height: 76px; padding-bottom: 28px !important; }
-.variants :global(.ant-input-textarea-show-count .ant-input-data-count) { position: absolute; inset-inline-end: 12px !important; bottom: 6px !important; color: var(--color-text-tertiary); pointer-events: none; }
-@media (max-width: 720px) { .preview, .variants article { padding: var(--space-lg); } }
+.preview,
+.variants article {
+  min-width: 0;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+.field {
+  display: grid;
+  gap: var(--space-xs);
+  width: 328px;
+  max-width: 100%;
+  color: var(--color-text);
+}
+.feedback {
+  display: block;
+  margin-top: var(--space);
+  color: var(--color-text-secondary);
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+}
+.variants h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.variants p {
+  margin: 0 0 var(--space);
+  color: var(--color-text-secondary);
+}
+.variants :global(.ant-input),
+.variants :global(.ant-input-affix-wrapper),
+.variants :global(.ant-input-group-wrapper),
+.variants :global(.ant-input-textarea) {
+  max-width: 100%;
+}
+.variants :global(.ant-input:not(textarea)),
+.variants :global(.ant-input-affix-wrapper),
+.variants :global(.ant-input-group-wrapper) {
+  width: 328px;
+}
+.variants :global(.ant-input-search) {
+  width: 328px;
+  max-width: 100%;
+}
+.variants :global(.ant-input-search .ant-input) {
+  width: auto;
+  min-width: 0;
+  flex: 1;
+}
+.variants :global(.ant-input-textarea-affix-wrapper) {
+  width: 552px;
+  max-width: 100%;
+}
+.stack {
+  display: grid;
+  justify-items: start;
+  gap: var(--space);
+}
+.otpGroup {
+  display: grid;
+  gap: var(--space-sm);
+}
+.otpGroup :global(.ant-otp) {
+  max-width: 100%;
+}
+.variants .otpGroup :global(.ant-otp .ant-input) {
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  max-width: 100%;
+  padding: 0;
+  text-align: center;
+}
+.otpLabel {
+  color: var(--color-text-secondary);
+}
+.otpGroup output {
+  color: var(--color-text-secondary);
+}
+.result {
+  display: block;
+  margin-top: var(--space-sm);
+  color: var(--color-text-tertiary);
+}
+.errorText {
+  display: block;
+  margin-top: var(--space-xs);
+  color: var(--color-error);
+}
+.preview :global(.ant-input:hover:not(:disabled)),
+.preview :global(.ant-input-affix-wrapper:hover:not(.ant-input-affix-wrapper-disabled)),
+.variants :global(.ant-input:hover:not(:disabled)),
+.variants :global(.ant-input-affix-wrapper:hover:not(.ant-input-affix-wrapper-disabled)) {
+  border-color: var(--input-border-hover) !important;
+}
+.preview :global(.ant-input:focus),
+.preview :global(.ant-input-affix-wrapper-focused),
+.variants :global(.ant-input:focus),
+.variants :global(.ant-input-affix-wrapper-focused) {
+  border-color: var(--input-border-focus) !important;
+  box-shadow: var(--input-shadow-focus) !important;
+}
+.variants :global(.ant-input-status-error) {
+  border-color: var(--color-error) !important;
+}
+.variants :global(.ant-input-textarea-show-count) {
+  position: relative;
+}
+.variants :global(.ant-input-textarea-show-count > textarea.ant-input) {
+  min-height: 76px;
+  padding-bottom: 28px !important;
+}
+.variants :global(.ant-input-textarea-show-count .ant-input-data-count) {
+  position: absolute;
+  inset-inline-end: 12px !important;
+  bottom: 6px !important;
+  color: var(--color-text-tertiary);
+  pointer-events: none;
+}
+@media (max-width: 720px) {
+  .preview,
+  .variants article {
+    padding: var(--space-lg);
+  }
+}

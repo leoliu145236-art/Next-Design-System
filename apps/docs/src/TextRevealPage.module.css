@@ -12,6 +12,10 @@
 }
 
 .variants {
+  min-width: 0;
+  margin-inline: 0;
+  padding: 0;
+  border: 0;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-xs);
@@ -36,10 +40,12 @@
   font-size: clamp(24px, 3vw, 38px);
   font-weight: 600;
   line-height: 1.35;
-  letter-spacing: -.025em;
+  letter-spacing: -0.025em;
   text-align: center;
 }
 
 @media (max-width: 760px) {
-  .preview { min-height: 190px; }
+  .preview {
+    min-height: 190px;
+  }
 }

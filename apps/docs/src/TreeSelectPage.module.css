@@ -1,17 +1,78 @@
-.demo, .variants article { min-width: 0; padding: 24px; border: 1px solid var(--color-border-secondary); border-radius: var(--radius-lg); background: var(--color-bg-container); }
-.page :global(.cards) > article { padding: 24px; }
-.field { display: block; margin-bottom: var(--space-xs); color: var(--color-text); }
-.select { width: 100%; }
-.feedback { display: block; margin-top: var(--space); color: var(--color-text-secondary); }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--space); margin-top: var(--space); }
-.variants h3 { margin: 0 0 var(--space-xs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.variants p { margin: 0 0 var(--space); color: var(--color-text-secondary); }
-.stack { display: grid; gap: var(--space); }
-.errorText { display: block; margin-top: var(--space-xs); color: var(--color-error); }
-.demo :global(.ant-select), .variants :global(.ant-select:not(.ant-select-status-error)) { border-color: var(--input-border); }
-.demo :global(.ant-select:not(.ant-select-disabled):hover), .variants :global(.ant-select:not(.ant-select-disabled):not(.ant-select-status-error):hover) { border-color: var(--input-border-hover); }
-.demo :global(.ant-select-focused), .variants :global(.ant-select-focused:not(.ant-select-status-error)) { border-color: var(--input-border-focus); box-shadow: var(--input-shadow-focus); }
-.variants :global(.ant-select-status-error), .variants :global(.ant-select-status-error:hover), .variants :global(.ant-select-status-error.ant-select-focused) { border-color: var(--color-error); }
-.variants :global(.ant-select-tree-node-content-wrapper:hover) { background: var(--color-fill-tertiary); }
-.variants :global(.ant-select-tree-node-content-wrapper.ant-select-tree-node-selected) { background: var(--color-primary-bg); }
-@media (max-width: 720px) { .demo, .variants article { padding: 24px; } }
+.demo,
+.variants article {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-container);
+}
+.page :global(.cards) > article {
+  padding: 24px;
+}
+.field {
+  display: block;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text);
+}
+.select {
+  width: 100%;
+}
+.feedback {
+  display: block;
+  margin-top: var(--space);
+  color: var(--color-text-secondary);
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: var(--space);
+  margin-top: var(--space);
+}
+.variants h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.variants p {
+  margin: 0 0 var(--space);
+  color: var(--color-text-secondary);
+}
+.stack {
+  display: grid;
+  gap: var(--space);
+}
+.errorText {
+  display: block;
+  margin-top: var(--space-xs);
+  color: var(--color-error);
+}
+.demo :global(.ant-select),
+.variants :global(.ant-select:not(.ant-select-status-error)) {
+  border-color: var(--input-border);
+}
+.demo :global(.ant-select:not(.ant-select-disabled):hover),
+.variants :global(.ant-select:not(.ant-select-disabled):not(.ant-select-status-error):hover) {
+  border-color: var(--input-border-hover);
+}
+.demo :global(.ant-select-focused),
+.variants :global(.ant-select-focused:not(.ant-select-status-error)) {
+  border-color: var(--input-border-focus);
+  box-shadow: var(--input-shadow-focus);
+}
+.variants :global(.ant-select-status-error),
+.variants :global(.ant-select-status-error:hover),
+.variants :global(.ant-select-status-error.ant-select-focused) {
+  border-color: var(--color-error);
+}
+.variants :global(.ant-select-tree-node-content-wrapper:hover) {
+  background: var(--color-fill-tertiary);
+}
+.variants :global(.ant-select-tree-node-content-wrapper.ant-select-tree-node-selected) {
+  background: var(--color-primary-bg);
+}
+@media (max-width: 720px) {
+  .demo,
+  .variants article {
+    padding: 24px;
+  }
+}

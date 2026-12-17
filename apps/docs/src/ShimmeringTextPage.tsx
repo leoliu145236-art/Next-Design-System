@@ -21,7 +21,12 @@ export default function ShimmeringTextPage() {
             <p className="sectionLead">一道柔和的高光掠过文字，主体始终保持清晰。</p>
           </div>
           <div className={styles.controls}>
-            <Button onClick={() => { setPaused(false); setReplay((value) => value + 1); }}>
+            <Button
+              onClick={() => {
+                setPaused(false);
+                setReplay((value) => value + 1);
+              }}
+            >
               重播
             </Button>
             <Button onClick={() => setPaused((value) => !value)}>
@@ -38,13 +43,20 @@ export default function ShimmeringTextPage() {
 
       <section className="section" id="guidance">
         <h2>使用建议</h2>
-        <p className="sectionLead">适合短标题或需要轻微强调的提示。保持文字与背景的对比度，避免用于长段落或高频操作区域。系统开启“减少动态效果”时，文字静态显示。</p>
+        <p className="sectionLead">
+          适合短标题或需要轻微强调的提示。保持文字与背景的对比度，避免用于长段落或高频操作区域。系统开启“减少动态效果”时，文字静态显示。
+        </p>
       </section>
 
       <section className="section" id="development">
         <h2>开发用法</h2>
-        <p className="sectionLead">使用 <code>children</code> 传入文字；通过 <code>className</code> 设置字号和颜色，通过 <code>paused</code> 显示静态文字。</p>
-        <pre className={shared.code}><code>{code}</code></pre>
+        <p className="sectionLead">
+          使用 <code>children</code> 传入文字；通过 <code>className</code> 设置字号和颜色，通过{' '}
+          <code>paused</code> 显示静态文字。
+        </p>
+        <pre className={shared.code}>
+          <code>{code}</code>
+        </pre>
       </section>
     </>
   );

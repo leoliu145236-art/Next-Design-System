@@ -1,19 +1,95 @@
-.demo { padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--transfer-panel-radius); background: var(--color-bg-container); }
-.page :global(.cards) > article { padding: var(--space-lg); }
-.demoHeader { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space); margin-bottom: var(--space); }
-.demoHeader h3, .variants h3 { margin: 0 0 var(--space-xxs); font-size: var(--font-size-heading-5); font-weight: var(--font-weight-secondary); }
-.demoHeader p, .variants p { margin: 0; color: var(--color-text-secondary); }
-.count { flex: 0 0 auto; padding: var(--space-xxs) var(--space-xs); border-radius: var(--radius-full); background: var(--color-primary-bg); color: var(--color-primary); }
-.transferWrap { overflow-x: auto; padding-bottom: 2px; }
-.transferWrap :global(.ant-transfer) { width: max-content; max-width: 100%; }
-.transferWrap :global(.ant-transfer-list) { border-radius: var(--transfer-panel-radius); }
-.transferWrap :global(.ant-transfer-list-header) { border-start-start-radius: var(--transfer-panel-radius); border-start-end-radius: var(--transfer-panel-radius); }
-.transferWrap :global(.ant-transfer-list-content-item) { padding-block: var(--transfer-item-padding-block); }
-.summary { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: var(--space); margin-top: var(--space); padding-top: var(--space); border-top: 1px solid var(--color-border-secondary); }
-.summary span { color: var(--color-text-secondary); overflow-wrap: anywhere; }
-.variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: var(--space); }
-.variants article { min-width: 0; padding: var(--space-lg); border: 1px solid var(--color-border-secondary); border-radius: var(--transfer-panel-radius); background: var(--color-bg-container); overflow-x: auto; }
-.variants article p { margin-bottom: var(--space); }
-.variants :global(.ant-transfer) { width: max-content; }
-.variants :global(.ant-transfer-list) { border-radius: var(--transfer-panel-radius); }
-@media (max-width: 720px) { .demoHeader { flex-direction: column; } .summary { grid-template-columns: 1fr; gap: var(--space-xxs); } }
+.demo {
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--transfer-panel-radius);
+  background: var(--color-bg-container);
+}
+.page :global(.cards) > article {
+  padding: var(--space-lg);
+}
+.demoHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space);
+  margin-bottom: var(--space);
+}
+.demoHeader h3,
+.variants h3 {
+  margin: 0 0 var(--space-xxs);
+  font-size: var(--font-size-heading-5);
+  font-weight: var(--font-weight-secondary);
+}
+.demoHeader p,
+.variants p {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+.count {
+  flex: 0 0 auto;
+  padding: var(--space-xxs) var(--space-xs);
+  border-radius: var(--radius-full);
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+}
+.transferWrap {
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+.transferWrap :global(.ant-transfer) {
+  width: max-content;
+  max-width: 100%;
+}
+.transferWrap :global(.ant-transfer-list) {
+  border-radius: var(--transfer-panel-radius);
+}
+.transferWrap :global(.ant-transfer-list-header) {
+  border-start-start-radius: var(--transfer-panel-radius);
+  border-start-end-radius: var(--transfer-panel-radius);
+}
+.transferWrap :global(.ant-transfer-list-content-item) {
+  padding-block: var(--transfer-item-padding-block);
+}
+.summary {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  gap: var(--space);
+  margin-top: var(--space);
+  padding-top: var(--space);
+  border-top: 1px solid var(--color-border-secondary);
+}
+.summary span {
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: var(--space);
+}
+.variants article {
+  min-width: 0;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--transfer-panel-radius);
+  background: var(--color-bg-container);
+  overflow-x: auto;
+}
+.variants article p {
+  margin-bottom: var(--space);
+}
+.variants :global(.ant-transfer) {
+  width: max-content;
+}
+.variants :global(.ant-transfer-list) {
+  border-radius: var(--transfer-panel-radius);
+}
+@media (max-width: 720px) {
+  .demoHeader {
+    flex-direction: column;
+  }
+  .summary {
+    grid-template-columns: 1fr;
+    gap: var(--space-xxs);
+  }
+}

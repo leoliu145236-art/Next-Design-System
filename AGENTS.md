@@ -4,13 +4,13 @@
 
 ## 实现前查阅
 
-| 内容 | 项目来源 |
-| --- | --- |
-| 颜色、字号和行高、字重、间距、圆角 | [设计 token 入口](packages/tokens/src/index.ts)及其对应定义 |
-| 控件高度、图标尺寸等组件默认值 | [组件 token](packages/tokens/src/components.ts) |
-| 项目已经封装并导出的组件 | [本地组件入口](packages/ui/src/index.ts) |
-| 组件用法、变体和交互状态 | [设计规范板](apps/docs/src/App.tsx)及对应的组件示例，如[分页](apps/docs/src/PaginationPage.tsx) |
-| 图标名称与实际导出 | [图标文档](apps/docs/src/IconsPage.tsx)和[本地图标库](apps/docs/src/vendor/lucide/index.mjs) |
+| 内容                               | 项目来源                                                                                        |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------- |
+| 颜色、字号和行高、字重、间距、圆角 | [设计 token 入口](packages/tokens/src/index.ts)及其对应定义                                     |
+| 控件高度、图标尺寸等组件默认值     | [组件 token](packages/tokens/src/components.ts)                                                 |
+| 项目已经封装并导出的组件           | [本地组件入口](packages/ui/src/index.ts)                                                        |
+| 组件用法、变体和交互状态           | [设计规范板](apps/docs/src/App.tsx)及对应的组件示例，如[分页](apps/docs/src/PaginationPage.tsx) |
+| 图标名称与实际导出                 | [图标文档](apps/docs/src/IconsPage.tsx)和[本地图标库](apps/docs/src/vendor/lucide/index.mjs)    |
 
 ## 实现要求
 

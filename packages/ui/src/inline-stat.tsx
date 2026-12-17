@@ -26,7 +26,10 @@ export function InlineStat({ items, className }: InlineStatProps) {
         <div className={styles.item} key={item.label}>
           <dt className={styles.label}>
             {item.icon && (
-              <span className={`${styles.icon} ${item.iconTone === 'positive' ? styles.iconPositive : item.iconTone === 'negative' ? styles.iconNegative : ''}`} aria-hidden="true">
+              <span
+                className={`${styles.icon} ${item.iconTone === 'positive' ? styles.iconPositive : item.iconTone === 'negative' ? styles.iconNegative : ''}`}
+                aria-hidden="true"
+              >
                 {item.icon}
               </span>
             )}
@@ -36,7 +39,9 @@ export function InlineStat({ items, className }: InlineStatProps) {
             <div className={styles.main}>
               <span className={styles.value}>{item.value}</span>
               {item.trend && (
-                <span className={`${styles.trend} ${item.trend.tone === 'positive' ? styles.positive : styles.negative}`}>
+                <span
+                  className={`${styles.trend} ${item.trend.tone === 'positive' ? styles.positive : styles.negative}`}
+                >
                   <span aria-hidden="true">{item.trend.direction === 'up' ? '↑' : '↓'}</span>
                   {item.trend.value}
                 </span>

@@ -8,6 +8,7 @@ import { getTypographyCssVariables } from '../../../packages/tokens/src/typograp
 import { getColorCssVariables } from '../../../packages/tokens/src/semantic-colors';
 import { getFoundationCssVariables } from '../../../packages/tokens/src/foundations';
 import { componentCssVariables } from '../../../packages/tokens/src/components';
+// oxlint-disable-next-line import/no-unassigned-import -- global stylesheet is loaded for its side effect
 import './styles.css';
 
 for (const [name, value] of Object.entries(getTypographyCssVariables())) {

@@ -1,9 +1,33 @@
 import { useState } from 'react';
 import {
-  Search, Plus, Pencil, Trash2, Copy, Download, Upload, Check,
-  X, ChevronRight, ChevronDown, ArrowLeft, ArrowRight, ExternalLink,
-  House, Menu, Settings, Bell, CircleCheck, TriangleAlert, CircleX,
-  Info, Monitor, Workflow, Database, SlidersHorizontal, RefreshCw, Filter,
+  Search,
+  Plus,
+  Pencil,
+  Trash2,
+  Copy,
+  Download,
+  Upload,
+  Check,
+  X,
+  ChevronRight,
+  ChevronDown,
+  ArrowLeft,
+  ArrowRight,
+  ExternalLink,
+  House,
+  Menu,
+  Settings,
+  Bell,
+  CircleCheck,
+  TriangleAlert,
+  CircleX,
+  Info,
+  Monitor,
+  Workflow,
+  Database,
+  SlidersHorizontal,
+  RefreshCw,
+  Filter,
 } from './vendor/lucide/index.mjs';
 import styles from './IconsPage.module.css';
 import { shapeIcons } from './shape-icons';
@@ -65,7 +89,6 @@ export function IconsPage() {
 
       setCopyFeedback(`已复制 ${name}${copyMode === 'svg' ? ' 的 SVG' : ' 组件名'}`);
     } catch {
-
       setCopyFeedback('复制失败，请检查浏览器的剪贴板权限后重试。');
     }
   }
@@ -78,19 +101,33 @@ export function IconsPage() {
   const layoutResults = layoutIcons.filter(matches);
   const fileResults = fileIcons.filter(matches);
   const arrowResults = arrowIcons.filter(matches);
-  const resultCount = new Set([...commonResults, ...shapeResults, ...layoutResults, ...fileResults, ...arrowResults].map(icon => icon.name)).size;
+  const resultCount = new Set(
+    [...commonResults, ...shapeResults, ...layoutResults, ...fileResults, ...arrowResults].map(
+      (icon) => icon.name,
+    ),
+  ).size;
   return (
     <>
       <section id="icon-spec" className="section">
         <h2>图标规范</h2>
-        <p className="sectionLead">统一使用 Lucide 线性图标。本页默认以 24 × 24px 展示，描边宽度为 2，颜色通过 currentColor 继承。</p>
+        <p className="sectionLead">
+          统一使用 Lucide 线性图标。本页默认以 24 × 24px 展示，描边宽度为 2，颜色通过 currentColor
+          继承。
+        </p>
         <div className={styles.spec}>
           <Search className={styles.icon} strokeWidth={2} aria-hidden="true" />
-          <div><strong>24 × 24px · strokeWidth 2</strong><p><code>--icon-size-lg</code> · 页面入口、卡片与独立功能图标</p></div>
+          <div>
+            <strong>24 × 24px · strokeWidth 2</strong>
+            <p>
+              <code>--icon-size-lg</code> · 页面入口、卡片与独立功能图标
+            </p>
+          </div>
         </div>
       </section>
-      <div className={styles.searchArea} role="search" aria-label="图标检索">
-        <label htmlFor="icon-search" className={styles.searchLabel}>搜索图标</label>
+      <search className={styles.searchArea} aria-label="图标检索">
+        <label htmlFor="icon-search" className={styles.searchLabel}>
+          搜索图标
+        </label>
         <div className={styles.searchField}>
           <Search width={16} height={16} strokeWidth={2} aria-hidden="true" />
           <input
@@ -99,90 +136,143 @@ export function IconsPage() {
             placeholder="搜索中文名称或组件名，如：圆形、Circle、circle-dashed"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            onKeyDown={(event) => { if (event.key === 'Escape') setQuery(''); }}
+            onKeyDown={(event) => {
+              if (event.key === 'Escape') setQuery('');
+            }}
             aria-describedby="icon-search-status"
           />
-          {query && <button type="button" onClick={() => setQuery('')} aria-label="清空图标搜索"><X width={16} height={16} strokeWidth={2} aria-hidden="true" /></button>}
+          {query && (
+            <button type="button" onClick={() => setQuery('')} aria-label="清空图标搜索">
+              <X width={16} height={16} strokeWidth={2} aria-hidden="true" />
+            </button>
+          )}
         </div>
-        <p id="icon-search-status" className={styles.searchStatus} role="status">
+        <output id="icon-search-status" className={styles.searchStatus}>
           {keyword ? `找到 ${resultCount} 个图标` : `共 ${resultCount} 个图标，支持中文与英文检索`}
           {keyword && resultCount === 0 && '，请尝试其他关键词。'}
-        </p>
+        </output>
         <div className={styles.copyToolbar}>
           <label htmlFor="icon-copy-mode">点击图标复制</label>
-          <select id="icon-copy-mode" value={copyMode} onChange={event => { setCopyMode(event.target.value as 'name' | 'svg'); setCopyFeedback(''); }}>
+          <select
+            id="icon-copy-mode"
+            value={copyMode}
+            onChange={(event) => {
+              setCopyMode(event.target.value as 'name' | 'svg');
+              setCopyFeedback('');
+            }}
+          >
             <option value="name">组件名</option>
             <option value="svg">SVG</option>
           </select>
-          <span role="status" className={styles.copyFeedback}>{copyFeedback}</span>
+          <output className={styles.copyFeedback}>{copyFeedback}</output>
         </div>
-      </div>
+      </search>
       <section id="icon-library" className="section">
         <h2>常用界面图标</h2>
         <div className={styles.grid}>
-          {commonResults.length === 0 && <p className={styles.empty}>常用界面图标中暂无匹配结果。</p>}
+          {commonResults.length === 0 && (
+            <p className={styles.empty}>常用界面图标中暂无匹配结果。</p>
+          )}
           {commonResults.map(({ name, label, Icon }) => (
-            <button type="button" className={styles.card} key={name} onClick={event => copyIcon(name, event.currentTarget)} aria-label={"复制 " + name + (copyMode === "svg" ? " SVG" : " 组件名")} title="点击复制">
+            <button
+              type="button"
+              className={styles.card}
+              key={name}
+              onClick={(event) => copyIcon(name, event.currentTarget)}
+              aria-label={'复制 ' + name + (copyMode === 'svg' ? ' SVG' : ' 组件名')}
+              title="点击复制"
+            >
               <Icon className={styles.icon} strokeWidth={2} aria-hidden="true" />
               <span>{label}</span>
               <code>{name}</code>
-
             </button>
           ))}
         </div>
       </section>
       <section id="icon-shapes" className="section">
-        <h2>形状图标 <span className={styles.count}>Shapes · {shapeResults.length}</span></h2>
+        <h2>
+          形状图标 <span className={styles.count}>Shapes · {shapeResults.length}</span>
+        </h2>
         <div className={styles.grid}>
           {shapeResults.length === 0 && <p className={styles.empty}>形状图标中暂无匹配结果。</p>}
           {shapeResults.map(({ name, label, Icon }) => (
-            <button type="button" className={styles.card} key={name} onClick={event => copyIcon(name, event.currentTarget)} aria-label={"复制 " + name + (copyMode === "svg" ? " SVG" : " 组件名")} title="点击复制">
+            <button
+              type="button"
+              className={styles.card}
+              key={name}
+              onClick={(event) => copyIcon(name, event.currentTarget)}
+              aria-label={'复制 ' + name + (copyMode === 'svg' ? ' SVG' : ' 组件名')}
+              title="点击复制"
+            >
               <Icon className={styles.icon} strokeWidth={2} aria-hidden="true" />
               <span>{label}</span>
               <code>{name}</code>
-
             </button>
           ))}
         </div>
       </section>
       <section id="icon-layout" className="section">
-        <h2>布局图标 <span className={styles.count}>Layout · {layoutResults.length}</span></h2>
+        <h2>
+          布局图标 <span className={styles.count}>Layout · {layoutResults.length}</span>
+        </h2>
         <div className={styles.grid}>
           {layoutResults.length === 0 && <p className={styles.empty}>布局图标中暂无匹配结果。</p>}
           {layoutResults.map(({ name, label, Icon }) => (
-            <button type="button" className={styles.card} key={name} onClick={event => copyIcon(name, event.currentTarget)} aria-label={"复制 " + name + (copyMode === "svg" ? " SVG" : " 组件名")} title="点击复制">
+            <button
+              type="button"
+              className={styles.card}
+              key={name}
+              onClick={(event) => copyIcon(name, event.currentTarget)}
+              aria-label={'复制 ' + name + (copyMode === 'svg' ? ' SVG' : ' 组件名')}
+              title="点击复制"
+            >
               <Icon className={styles.icon} strokeWidth={2} aria-hidden="true" />
               <span>{label}</span>
               <code>{name}</code>
-
             </button>
           ))}
         </div>
       </section>
       <section id="icon-files" className="section">
-        <h2>文件图标 <span className={styles.count}>Files · {fileResults.length}</span></h2>
+        <h2>
+          文件图标 <span className={styles.count}>Files · {fileResults.length}</span>
+        </h2>
         <div className={styles.grid}>
           {fileResults.length === 0 && <p className={styles.empty}>文件图标中暂无匹配结果。</p>}
           {fileResults.map(({ name, label, Icon }) => (
-            <button type="button" className={styles.card} key={name} onClick={event => copyIcon(name, event.currentTarget)} aria-label={"复制 " + name + (copyMode === "svg" ? " SVG" : " 组件名")} title="点击复制">
+            <button
+              type="button"
+              className={styles.card}
+              key={name}
+              onClick={(event) => copyIcon(name, event.currentTarget)}
+              aria-label={'复制 ' + name + (copyMode === 'svg' ? ' SVG' : ' 组件名')}
+              title="点击复制"
+            >
               <Icon className={styles.icon} strokeWidth={2} aria-hidden="true" />
               <span>{label}</span>
               <code>{name}</code>
-
             </button>
           ))}
         </div>
       </section>
       <section id="icon-arrows" className="section">
-        <h2>箭头图标 <span className={styles.count}>Arrows · {arrowResults.length}</span></h2>
+        <h2>
+          箭头图标 <span className={styles.count}>Arrows · {arrowResults.length}</span>
+        </h2>
         <div className={styles.grid}>
           {arrowResults.length === 0 && <p className={styles.empty}>箭头图标中暂无匹配结果。</p>}
           {arrowResults.map(({ name, label, Icon }) => (
-            <button type="button" className={styles.card} key={name} onClick={event => copyIcon(name, event.currentTarget)} aria-label={"复制 " + name + (copyMode === "svg" ? " SVG" : " 组件名")} title="点击复制">
+            <button
+              type="button"
+              className={styles.card}
+              key={name}
+              onClick={(event) => copyIcon(name, event.currentTarget)}
+              aria-label={'复制 ' + name + (copyMode === 'svg' ? ' SVG' : ' 组件名')}
+              title="点击复制"
+            >
               <Icon className={styles.icon} strokeWidth={2} aria-hidden="true" />
               <span>{label}</span>
               <code>{name}</code>
-
             </button>
           ))}
         </div>
@@ -190,9 +280,18 @@ export function IconsPage() {
       <section id="icon-rules" className="section">
         <h2>使用规则</h2>
         <div className="guideline">
-          <p>常规界面使用 16px 与 24px 两档尺寸。32px 高的按钮、输入框与紧凑导航使用 16px（<code>--icon-size-sm</code>）；本页图标库统一使用 24px（<code>--icon-size-lg</code>）。</p>
-          <p>使用现有 --color-icon-* 语义颜色；图标与文字垂直居中，按钮图文间距使用 --space-xs（8px）。</p>
-          <p>纯图标按钮必须提供可访问名称，并按需提供文字提示；装饰图标使用 aria-hidden。图标尺寸与按钮点击区域分别定义。</p>
+          <p>
+            常规界面使用 16px 与 24px 两档尺寸。32px 高的按钮、输入框与紧凑导航使用 16px（
+            <code>--icon-size-sm</code>）；本页图标库统一使用 24px（<code>--icon-size-lg</code>）。
+          </p>
+          <p>
+            使用现有 --color-icon-* 语义颜色；图标与文字垂直居中，按钮图文间距使用
+            --space-xs（8px）。
+          </p>
+          <p>
+            纯图标按钮必须提供可访问名称，并按需提供文字提示；装饰图标使用
+            aria-hidden。图标尺寸与按钮点击区域分别定义。
+          </p>
         </div>
       </section>
     </>
